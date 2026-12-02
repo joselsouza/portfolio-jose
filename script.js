@@ -8,7 +8,6 @@
     } catch (e) {}
   }
 
-  // Idioma
   var langButtons = document.querySelectorAll('[data-set-lang]');
 
   function applyLang(lang) {
@@ -31,7 +30,6 @@
 
   applyLang(root.dataset.lang === 'en' ? 'en' : 'pt');
 
-  // Tema
   function currentTheme() {
     if (root.dataset.theme) return root.dataset.theme;
     return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
@@ -53,7 +51,6 @@
 
   if (root.dataset.theme) syncThemeMeta();
 
-  // Demonstração em vídeo: abre o player embaixo do projeto (sem JS, o link abre o MP4).
   document.querySelectorAll('.demo-toggle').forEach(function (link) {
     var fig = document.getElementById(link.getAttribute('aria-controls'));
     if (!fig) return;

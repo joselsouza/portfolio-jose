@@ -17,7 +17,6 @@
       rel="stylesheet"
     />
     <script>
-      // Aplica idioma e tema salvos antes da pintura, para não piscar.
       (function () {
         var root = document.documentElement;
         try {
@@ -125,7 +124,6 @@
           </h2>
 
           <ol class="projects">
-            <!-- Caderno virtual -->
             <li class="project">
               <div class="project-head">
                 <h3>
@@ -164,7 +162,6 @@
               </p>
             </li>
 
-            <!-- AngraFight -->
             <li class="project">
               <div class="project-head">
                 <h3>AngraFight</h3>
@@ -205,8 +202,6 @@
               </p>
               <figure class="demo" id="demo-angrafight" hidden>
                 <video controls muted playsinline preload="none" poster="media/angrafight-demo.jpg" width="1280" height="800">
-                  <!-- jsDelivr responde a pedidos parciais (206), que o Safari do iPhone exige para vídeo.
-                       O arquivo do próprio site fica como reserva. -->
                   <source src="https://cdn.jsdelivr.net/gh/joselsouza/portfolio-jose@cc0497e02037ac54528147a37e99441f69f81dc7/media/angrafight-demo.mp4" type="video/mp4" />
                   <source src="media/angrafight-demo.mp4" type="video/mp4" />
                 </video>
@@ -217,7 +212,6 @@
               </figure>
             </li>
 
-            <!-- Landing page Jéssica -->
             <li class="project">
               <div class="project-head">
                 <h3>
@@ -254,7 +248,6 @@
               </p>
             </li>
 
-            <!-- Agente RAG -->
             <li class="project">
               <div class="project-head">
                 <h3>Atlas: <span data-l="pt">Agente RAG</span><span data-l="en">RAG Agent</span></h3>

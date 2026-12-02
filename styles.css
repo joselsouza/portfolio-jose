@@ -36,7 +36,6 @@
   color-scheme: dark;
 }
 
-/* Idioma: mostra só o conteúdo do idioma ativo */
 html[data-lang='pt'] [data-l='en'],
 html[data-lang='en'] [data-l='pt'] {
   display: none !important;
@@ -112,7 +111,6 @@ a:hover {
   padding: 36px 16px 64px;
 }
 
-/* Cabeçalho */
 .top {
   display: flex;
   align-items: center;
@@ -191,7 +189,6 @@ a:hover {
   color: var(--muted);
 }
 
-/* Seções */
 .block + .block {
   margin-top: 48px;
 }
@@ -234,7 +231,6 @@ strong {
   font-weight: 600;
 }
 
-/* Projetos */
 .projects {
   list-style: none;
   margin: 0;
@@ -319,7 +315,6 @@ strong {
   font-size: 12px;
 }
 
-/* Experiência */
 .company-name {
   font-size: 14px;
   font-weight: 600;
@@ -356,7 +351,6 @@ h4 {
   color: var(--subtle);
 }
 
-/* Ferramentas */
 .stack {
   margin: 0;
   font-size: 14px;
@@ -391,7 +385,6 @@ h4 {
   margin: 0;
 }
 
-/* Currículo */
 .prose .cv {
   margin-top: 20px;
 }
@@ -412,7 +405,6 @@ h4 {
   border-color: var(--subtle);
 }
 
-/* Rodapé */
 .foot {
   display: flex;
   gap: 18px;
