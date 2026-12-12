@@ -4,9 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>José Neto</title>
-    <meta name="description" content="José Neto, desenvolvedor de software. Projetos com Java, Spring Boot, React e Python." />
+    <meta name="description" content="José Neto, desenvolvedor de software. Projetos com TypeScript, Node.js, React e Python." />
     <meta property="og:title" content="José Neto" />
-    <meta property="og:description" content="Desenvolvedor de software. Projetos com Java, Spring Boot, React e Python." />
+    <meta property="og:description" content="Desenvolvedor de software. Projetos com TypeScript, Node.js, React e Python." />
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0f0f0f" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -71,15 +71,17 @@
           <div class="prose">
             <p data-l="pt">
               Sou desenvolvedor de software e gosto de construir sistemas completos, do banco de dados à
-              interface, com experiência em <strong>Java</strong> e
-              <a href="https://spring.io/projects/spring-boot" target="_blank" rel="noopener">Spring Boot</a> no
-              backend, <strong>React</strong> no frontend e <strong>Python</strong> para projetos com IA.
+              interface, com <strong>TypeScript</strong> de ponta a ponta:
+              <a href="https://nodejs.org" target="_blank" rel="noopener">Node.js</a> no backend,
+              <strong>React</strong> no frontend e <strong>Python</strong> para projetos com IA. Também tenho
+              experiência com <strong>Java</strong> e Spring Boot.
             </p>
             <p data-l="en">
               I'm a software developer who enjoys building complete systems, from the database to the
-              interface, with experience in <strong>Java</strong> and
-              <a href="https://spring.io/projects/spring-boot" target="_blank" rel="noopener">Spring Boot</a> on
-              the backend, <strong>React</strong> on the frontend and <strong>Python</strong> for AI projects.
+              interface, with <strong>TypeScript</strong> end to end:
+              <a href="https://nodejs.org" target="_blank" rel="noopener">Node.js</a> on the backend,
+              <strong>React</strong> on the frontend and <strong>Python</strong> for AI projects. I also have
+              experience with <strong>Java</strong> and Spring Boot.
             </p>
             <p data-l="pt">
               Tenho estudado agentes de IA, busca semântica (RAG) e como colocar produtos reais no ar, com
@@ -101,15 +103,19 @@
           <dl class="stack">
             <div>
               <dt>Backend</dt>
-              <dd><ul class="tags"><li>Java</li><li>Spring Boot</li><li>Spring Security</li><li>JPA</li><li>Flyway</li></ul></dd>
+              <dd><ul class="tags"><li>Node.js</li><li>TypeScript</li><li>Express</li><li>Prisma</li><li>Zod</li><li>Java</li><li>Spring Boot</li></ul></dd>
             </div>
             <div>
               <dt>Frontend</dt>
-              <dd><ul class="tags"><li>React</li><li>JavaScript</li><li>Vite</li><li>HTML</li><li>CSS</li></ul></dd>
+              <dd><ul class="tags"><li>React</li><li>TypeScript</li><li>Vite</li><li>PWA</li><li>HTML</li><li>CSS</li></ul></dd>
             </div>
             <div>
               <dt><span data-l="pt">Dados</span><span data-l="en">Data</span></dt>
-              <dd><ul class="tags"><li>PostgreSQL</li><li>Supabase</li></ul></dd>
+              <dd><ul class="tags"><li>PostgreSQL</li><li>Supabase</li><li>IndexedDB</li></ul></dd>
+            </div>
+            <div>
+              <dt><span data-l="pt">Ferramentas</span><span data-l="en">Tooling</span></dt>
+              <dd><ul class="tags"><li>Vitest</li><li>Playwright</li><li>Docker</li><li>GitHub Actions</li><li>Cloudflare</li></ul></dd>
             </div>
             <div>
               <dt><span data-l="pt">IA</span><span data-l="en">AI</span></dt>
@@ -159,6 +165,9 @@
                 <a href="https://meucaderno.joseluisneto.com.br" target="_blank" rel="noopener">
                   <span data-l="pt">Ver no ar</span><span data-l="en">Live app</span> ↗
                 </a>
+                <a href="https://github.com/joselsouza/caderno-virtual" target="_blank" rel="noopener">
+                  <span data-l="pt">Código</span><span data-l="en">Source</span> ↗
+                </a>
               </p>
             </li>
 
@@ -179,25 +188,29 @@
                 acompanhamento de graduação por frequência. A presença é registrada por
                 <strong>reconhecimento facial no navegador</strong>, rodando em um Web Worker; as fotos não
                 saem do aparelho, só os vetores numéricos vão ao servidor. Os alunos têm um portal próprio e
-                recebem notificações push.
+                recebem notificações push. Migrei o sistema de Java/Spring Boot para um
+                <strong>monorepo em TypeScript</strong>: API em Node.js com Express e Prisma, frontend em React
+                e um pacote compartilhado com os schemas Zod, validados dos dois lados.
               </p>
               <p data-l="en">
                 I built, end to end, the system that runs the AngraFight academy: student records, plans,
                 monthly fees with automatic billing through Asaas, overdue tracking and belt promotion based
                 on attendance. Attendance is recorded with <strong>in-browser face recognition</strong> running
                 in a Web Worker; photos never leave the device, only numeric vectors reach the server. Students
-                get their own portal and push notifications.
+                get their own portal and push notifications. I migrated the system from Java/Spring Boot to a
+                <strong>TypeScript monorepo</strong>: a Node.js API with Express and Prisma, a React frontend and
+                a shared package with Zod schemas validated on both sides.
               </p>
               <ul class="tags" aria-label="Tecnologias">
-                <li>Java 17</li><li>Spring Boot</li><li>Spring Security</li><li>PostgreSQL</li><li>Flyway</li>
-                <li>React 19</li><li>Vite</li><li>face-api.js</li>
+                <li>TypeScript</li><li>Node.js</li><li>Express 5</li><li>Prisma</li><li>PostgreSQL</li><li>Zod</li>
+                <li>React 19</li><li>Vite</li><li>face-api.js</li><li>Vitest</li><li>Playwright</li><li>Docker</li>
               </ul>
               <p class="links">
                 <a href="media/angrafight-demo.mp4" class="demo-toggle" aria-controls="demo-angrafight" aria-expanded="false">
                   <span data-l="pt">Ver demonstração</span><span data-l="en">Watch demo</span> ▸
                 </a>
-                <a href="https://github.com/gagoraro/gestao-academia" target="_blank" rel="noopener">
-                  <span data-l="pt">Código</span><span data-l="en">Source</span> ↗
+                <a href="https://angrafight.pages.dev" target="_blank" rel="noopener">
+                  <span data-l="pt">Ver no ar</span><span data-l="en">Live app</span> ↗
                 </a>
               </p>
               <figure class="demo" id="demo-angrafight" hidden>
@@ -245,6 +258,9 @@
                 <a href="https://jessicajornalista.com.br" target="_blank" rel="noopener">
                   <span data-l="pt">Ver no ar</span><span data-l="en">Live site</span> ↗
                 </a>
+                <a href="https://github.com/joselsouza/portfolio-jessica" target="_blank" rel="noopener">
+                  <span data-l="pt">Código</span><span data-l="en">Source</span> ↗
+                </a>
               </p>
             </li>
 
@@ -276,7 +292,7 @@
                 <li>Python</li><li>Gemini API</li><li>FAISS</li><li>NumPy</li><li>RAG</li>
               </ul>
               <p class="links">
-                <a href="https://github.com/gagoraro/agenterag" target="_blank" rel="noopener">
+                <a href="https://github.com/joselsouza/agenterag" target="_blank" rel="noopener">
                   <span data-l="pt">Código</span><span data-l="en">Source</span> ↗
                 </a>
               </p>
