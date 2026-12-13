@@ -132,6 +132,60 @@
           <ol class="projects">
             <li class="project">
               <div class="project-head">
+                <h3>AngraFight</h3>
+                <span class="date">
+                  <span data-l="pt">nov. de 2026</span><span data-l="en">Nov 2026</span>
+                </span>
+              </div>
+              <p class="project-kind">
+                <span data-l="pt">Sistema de gestão para academia de Jiu-Jitsu</span>
+                <span data-l="en">Management system for a Jiu-Jitsu academy</span>
+              </p>
+              <p data-l="pt">
+                Desenvolvi de ponta a ponta o sistema que administra a academia AngraFight: cadastro de alunos,
+                planos, mensalidades com cobrança automática via Asaas, controle de inadimplência e
+                acompanhamento de graduação por frequência. A presença é registrada por
+                <strong>reconhecimento facial no navegador</strong>, rodando em um Web Worker; as fotos não
+                saem do aparelho, só os vetores numéricos vão ao servidor. Os alunos têm um portal próprio e
+                recebem notificações push. Migrei o sistema de Java/Spring Boot para um
+                <strong>monorepo em TypeScript</strong>: API em Node.js com Express e Prisma, frontend em React
+                e um pacote compartilhado com os schemas Zod, validados dos dois lados.
+              </p>
+              <p data-l="en">
+                I built, end to end, the system that runs the AngraFight academy: student records, plans,
+                monthly fees with automatic billing through Asaas, overdue tracking and belt promotion based
+                on attendance. Attendance is recorded with <strong>in-browser face recognition</strong> running
+                in a Web Worker; photos never leave the device, only numeric vectors reach the server. Students
+                get their own portal and push notifications. I migrated the system from Java/Spring Boot to a
+                <strong>TypeScript monorepo</strong>: a Node.js API with Express and Prisma, a React frontend and
+                a shared package with Zod schemas validated on both sides.
+              </p>
+              <ul class="tags" aria-label="Tecnologias">
+                <li>TypeScript</li><li>Node.js</li><li>Express 5</li><li>Prisma</li><li>PostgreSQL</li><li>Zod</li>
+                <li>React 19</li><li>Vite</li><li>face-api.js</li><li>Docker</li>
+              </ul>
+              <p class="links">
+                <a href="media/angrafight-demo.mp4" class="demo-toggle" aria-controls="demo-angrafight" aria-expanded="false">
+                  <span data-l="pt">Ver demonstração</span><span data-l="en">Watch demo</span> ▸
+                </a>
+                <a href="https://angrafight.pages.dev" target="_blank" rel="noopener">
+                  <span data-l="pt">Ver no ar</span><span data-l="en">Live app</span> ↗
+                </a>
+              </p>
+              <figure class="demo" id="demo-angrafight" hidden>
+                <video controls muted playsinline preload="none" poster="media/angrafight-demo.jpg" width="1280" height="800">
+                  <source src="https://cdn.jsdelivr.net/gh/joselsouza/portfolio-jose@cc0497e02037ac54528147a37e99441f69f81dc7/media/angrafight-demo.mp4" type="video/mp4" />
+                  <source src="media/angrafight-demo.mp4" type="video/mp4" />
+                </video>
+                <figcaption>
+                  <span data-l="pt">Demonstração com dados fictícios, numa instância local. Nenhum dado real da academia.</span>
+                  <span data-l="en">Demo with fictitious data on a local instance. No real academy data. Captions in Portuguese.</span>
+                </figcaption>
+              </figure>
+            </li>
+
+            <li class="project">
+              <div class="project-head">
                 <h3>
                   <span data-l="pt">Caderno virtual</span><span data-l="en">Virtual notebook</span>
                 </h3>
@@ -169,60 +223,6 @@
                   <span data-l="pt">Código</span><span data-l="en">Source</span> ↗
                 </a>
               </p>
-            </li>
-
-            <li class="project">
-              <div class="project-head">
-                <h3>AngraFight</h3>
-                <span class="date">
-                  <span data-l="pt">nov. de 2026</span><span data-l="en">Nov 2026</span>
-                </span>
-              </div>
-              <p class="project-kind">
-                <span data-l="pt">Sistema de gestão para academia de Jiu-Jitsu</span>
-                <span data-l="en">Management system for a Jiu-Jitsu academy</span>
-              </p>
-              <p data-l="pt">
-                Desenvolvi de ponta a ponta o sistema que administra a academia AngraFight: cadastro de alunos,
-                planos, mensalidades com cobrança automática via Asaas, controle de inadimplência e
-                acompanhamento de graduação por frequência. A presença é registrada por
-                <strong>reconhecimento facial no navegador</strong>, rodando em um Web Worker; as fotos não
-                saem do aparelho, só os vetores numéricos vão ao servidor. Os alunos têm um portal próprio e
-                recebem notificações push. Migrei o sistema de Java/Spring Boot para um
-                <strong>monorepo em TypeScript</strong>: API em Node.js com Express e Prisma, frontend em React
-                e um pacote compartilhado com os schemas Zod, validados dos dois lados.
-              </p>
-              <p data-l="en">
-                I built, end to end, the system that runs the AngraFight academy: student records, plans,
-                monthly fees with automatic billing through Asaas, overdue tracking and belt promotion based
-                on attendance. Attendance is recorded with <strong>in-browser face recognition</strong> running
-                in a Web Worker; photos never leave the device, only numeric vectors reach the server. Students
-                get their own portal and push notifications. I migrated the system from Java/Spring Boot to a
-                <strong>TypeScript monorepo</strong>: a Node.js API with Express and Prisma, a React frontend and
-                a shared package with Zod schemas validated on both sides.
-              </p>
-              <ul class="tags" aria-label="Tecnologias">
-                <li>TypeScript</li><li>Node.js</li><li>Express 5</li><li>Prisma</li><li>PostgreSQL</li><li>Zod</li>
-                <li>React 19</li><li>Vite</li><li>face-api.js</li><li>Vitest</li><li>Playwright</li><li>Docker</li>
-              </ul>
-              <p class="links">
-                <a href="media/angrafight-demo.mp4" class="demo-toggle" aria-controls="demo-angrafight" aria-expanded="false">
-                  <span data-l="pt">Ver demonstração</span><span data-l="en">Watch demo</span> ▸
-                </a>
-                <a href="https://angrafight.pages.dev" target="_blank" rel="noopener">
-                  <span data-l="pt">Ver no ar</span><span data-l="en">Live app</span> ↗
-                </a>
-              </p>
-              <figure class="demo" id="demo-angrafight" hidden>
-                <video controls muted playsinline preload="none" poster="media/angrafight-demo.jpg" width="1280" height="800">
-                  <source src="https://cdn.jsdelivr.net/gh/joselsouza/portfolio-jose@cc0497e02037ac54528147a37e99441f69f81dc7/media/angrafight-demo.mp4" type="video/mp4" />
-                  <source src="media/angrafight-demo.mp4" type="video/mp4" />
-                </video>
-                <figcaption>
-                  <span data-l="pt">Demonstração com dados fictícios, numa instância local. Nenhum dado real da academia.</span>
-                  <span data-l="en">Demo with fictitious data on a local instance. No real academy data. Captions in Portuguese.</span>
-                </figcaption>
-              </figure>
             </li>
 
             <li class="project">
