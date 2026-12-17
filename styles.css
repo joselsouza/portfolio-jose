@@ -1410,3 +1410,23 @@ h4 {
 .foot a:hover {
   color: var(--fg);
 }
+
+/* ===== Ícone: kimono com faixa roxa ===== */
+
+.brand-icon {
+  flex: none;
+  align-self: center;
+  width: 22px;
+  height: 22px;
+  margin-right: -2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .brand-icon {
+    transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  .brand:hover .brand-icon {
+    transform: rotate(-8deg) translateY(-1px);
+  }
+}
