@@ -1398,3 +1398,61 @@ h4 {
     font-size: 0.625rem;
   }
 }
+
+/* ===== Fase 7: contato e rodapé ===== */
+
+.contact-lede {
+  max-width: 52ch;
+  margin: 0;
+  color: var(--muted);
+}
+
+.contact-email {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+  margin-top: clamp(24px, 4vw, 40px);
+}
+
+.contact-address {
+  min-width: 0;
+  font-size: clamp(1.5rem, 0.9rem + 3.4vw, 3.25rem);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  overflow-wrap: anywhere;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+.contact-copy {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.copy-status {
+  color: var(--accent-text);
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono);
+}
+
+.contact-links {
+  margin-top: clamp(28px, 4vw, 40px);
+}
+
+.foot {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono);
+}
+
+.foot a {
+  text-decoration: none;
+}
+
+.foot a:hover {
+  color: var(--fg);
+}
