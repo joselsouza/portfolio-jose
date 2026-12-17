@@ -1,0 +1,10 @@
+// Configuração do Worker de assets estáticos (Cloudflare Workers Builds).
+// O site é HTML/CSS/JS puro servido a partir da raiz do repositório.
+{
+  "name": "portfolio-jose",
+  "compatibility_date": "2026-12-16",
+  "assets": {
+    "directory": "."
+  },
+  "previews": {}
+}
