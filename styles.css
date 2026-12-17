@@ -773,6 +773,11 @@ h4 {
   box-shadow: 0 0 0 3px var(--ok-ring);
 }
 
+.status--dev::before {
+  background: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent);
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .status--live::before {
     animation: status-pulse 2.4s ease-in-out infinite;
