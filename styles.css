@@ -1127,18 +1127,11 @@ h4 {
   color: var(--fg);
 }
 
-/* Cargo sem tópicos: metadados em linha, ocupando a largura toda */
-
-.xp-role--solo .xp-meta {
-  grid-column: 1 / -1;
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px 18px;
-}
-
-.xp-role--solo .xp-meta .status {
-  margin-top: 0;
+.xp-company-kind {
+  grid-column: 1;
+  margin: -6px 0 14px;
+  color: var(--accent-text);
+  font-size: var(--fs-mono);
 }
 
 /* Linha do tempo interna (empresa com mais de um cargo) */
