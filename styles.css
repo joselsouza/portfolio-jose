@@ -779,36 +779,6 @@ h4 {
   color: var(--subtle);
 }
 
-.stack {
-  margin: 0;
-}
-
-.stack div {
-  display: grid;
-  grid-template-columns: 140px 1fr;
-  align-items: center;
-  gap: 16px;
-  padding: 14px 0;
-  border-bottom: 1px solid var(--line);
-}
-
-.stack div:first-child {
-  border-top: 1px solid var(--line);
-}
-
-.stack dt {
-  font-weight: 500;
-}
-
-.stack dd {
-  margin: 0;
-  color: var(--muted);
-}
-
-.stack .tags {
-  margin: 0;
-}
-
 .foot {
   display: flex;
   gap: 20px;
@@ -1008,11 +978,6 @@ h4 {
 
   .nav-link {
     padding: 6px 10px;
-  }
-
-  .stack div {
-    grid-template-columns: 1fr;
-    gap: 10px;
   }
 }
 
@@ -1256,43 +1221,46 @@ h4 {
   --sticker-edge: rgba(21, 21, 20, 0.1);
 }
 
-.stack .stickers {
+/* Uma só lista de adesivos que flui e quebra linha, sem categorias visíveis. */
+.stickers {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 10px 14px;
+  gap: 4px 2px;
   margin: 0;
-  padding: 10px 0;
+  padding: 8px 0;
   list-style: none;
 }
 
+/* --s: tamanho do adesivo; --k: escala (menor no celular). */
 .sticker {
-  --s: 104px;
+  --s: 84px;
+  --k: 1;
   --r: 0deg;
   --y: 0px;
+  --d: calc(var(--s) * var(--k));
   position: relative;
   flex: none;
-  width: var(--s);
-  height: var(--s);
-  transform: translateY(var(--y)) rotate(calc(var(--r) * var(--flip, 1)));
+  width: var(--d);
+  height: var(--d);
+  transform: translateY(var(--y)) rotate(var(--r));
   filter: drop-shadow(0 1px 1px rgba(21, 21, 20, 0.14)) drop-shadow(0 6px 10px rgba(21, 21, 20, 0.12));
 }
 
 /* Variação "solta": tamanhos, rotações e deslocamentos diferentes. */
-.sticker:nth-child(3n + 1) { --s: 112px; }
-.sticker:nth-child(4n + 2) { --s: 94px; }
-.sticker:nth-child(5n + 3) { --s: 120px; }
+.sticker:nth-child(3n + 1) { --s: 88px; }
+.sticker:nth-child(4n + 2) { --s: 76px; }
+.sticker:nth-child(5n + 3) { --s: 96px; }
+.sticker:nth-child(7n + 5) { --s: 72px; }
 .sticker:nth-child(odd) { --r: -7deg; }
 .sticker:nth-child(even) { --r: 6deg; }
-.sticker:nth-child(3n) { --r: -3deg; --y: 6px; }
-.sticker:nth-child(4n + 1) { --r: 9deg; --y: -4px; }
-.sticker:nth-child(5n + 2) { --r: -11deg; --y: 3px; }
+.sticker:nth-child(3n) { --r: -3deg; --y: 7px; }
+.sticker:nth-child(4n + 1) { --r: 9deg; --y: -6px; }
+.sticker:nth-child(5n + 2) { --r: -11deg; --y: 4px; }
+.sticker:nth-child(6n + 4) { --r: 4deg; --y: -8px; }
 
-/* Grupos pares espelham as rotações e trocam os tamanhos, para as fileiras não se repetirem. */
-.stack > div:nth-child(even) .sticker { --flip: -1; }
-.stack > div:nth-child(even) .sticker:nth-child(3n + 1) { --s: 98px; }
-.stack > div:nth-child(even) .sticker:nth-child(3n + 2) { --s: 116px; }
-.stack > div:nth-child(3n) .sticker:nth-child(2n) { --y: -5px; }
+/* Nomes longos ganham um adesivo maior para caber sem quebrar a palavra. */
+.sticker.sticker--long { --s: 94px; }
 
 /* Face do adesivo: o canto inferior direito é cortado para dar lugar à aba descolada. */
 .sticker-face {
@@ -1303,7 +1271,7 @@ h4 {
   align-items: center;
   justify-content: center;
   gap: 6px;
-  padding: 14%;
+  padding: 11%;
   border-radius: 50%;
   background: var(--sticker-paper);
   box-shadow: inset 0 0 0 1px var(--sticker-edge), inset 0 0 0 5px var(--sticker-paper),
@@ -1323,8 +1291,8 @@ h4 {
   height: 32%;
   background: linear-gradient(135deg, #fff 0%, var(--sticker-back) 50%);
   clip-path: polygon(0 0, 100% 0, 0 100%);
-  -webkit-mask-image: radial-gradient(circle calc(var(--s) / 2) at 156.25% 156.25%, #000 99%, transparent 100%);
-  mask-image: radial-gradient(circle calc(var(--s) / 2) at 156.25% 156.25%, #000 99%, transparent 100%);
+  -webkit-mask-image: radial-gradient(circle calc(var(--d) / 2) at 156.25% 156.25%, #000 99%, transparent 100%);
+  mask-image: radial-gradient(circle calc(var(--d) / 2) at 156.25% 156.25%, #000 99%, transparent 100%);
 }
 
 .sticker img {
@@ -1339,13 +1307,14 @@ h4 {
   font-size: 0.6875rem;
   font-weight: 500;
   line-height: 1.15;
+  letter-spacing: -0.02em;
   text-align: center;
   overflow-wrap: anywhere;
 }
 
 .sticker--text .sticker-name {
   font-family: var(--font-sans);
-  font-size: 0.9375rem;
+  font-size: 0.8125rem;
   font-weight: 700;
   letter-spacing: -0.01em;
 }
@@ -1357,22 +1326,18 @@ h4 {
 
   .sticker:hover {
     z-index: 1;
-    transform: translateY(var(--y)) rotate(0deg) scale(1.08);
+    transform: translateY(var(--y)) rotate(0deg) scale(1.1);
   }
 }
 
 @media (max-width: 640px) {
-  .stack .stickers {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(88px, 1fr));
-    justify-items: center;
-    gap: 12px;
+  .stickers {
+    justify-content: center;
+    gap: 2px 6px;
   }
 
-  .stack > div .stickers .sticker:nth-child(n) {
-    --s: 88px;
-    --r: 0deg;
-    --y: 0px;
+  .sticker {
+    --k: 0.78;
   }
 
   .sticker img {
@@ -1380,6 +1345,10 @@ h4 {
   }
 
   .sticker-name {
+    font-size: 0.5625rem;
+  }
+
+  .sticker--text .sticker-name {
     font-size: 0.625rem;
   }
 }
