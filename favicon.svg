@@ -1,16 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <title>Mascote de kimono branco com faixa roxa</title>
-  <defs>
-    <linearGradient id="p" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#e2bd5c"/>
-      <stop offset="1" stop-color="#a9821c"/>
-    </linearGradient>
-  </defs>
-  <path fill="#fff" stroke="#8a816c" stroke-width="1.3" stroke-linejoin="round" d="M10.5 17.5h11c2.8 0 4.5 2 4.5 4.6v6.4c0 1.4-1 2.5-2.4 2.5H8.4C7 31 6 29.9 6 28.5v-6.4c0-2.6 1.7-4.6 4.5-4.6Z"/>
-  <path fill="none" stroke="#8a816c" stroke-width="1.3" stroke-linecap="round" d="M12.5 17.8 18 24.5M19.5 17.8 14 24.5"/>
+  <title>Mascote de kimono com faixa roxa</title>
+  <style>
+    .pele { fill: #151514; }
+    .olho { fill: #fdfcf9; }
+    .gi { fill: #ffffff; stroke: #8a816c; }
+    .gola { stroke: #8a816c; }
+    @media (prefers-color-scheme: dark) {
+      .pele { fill: #ecebe6; }
+      .olho { fill: #151514; }
+      .gi { fill: #2a2925; stroke: #8a8679; }
+      .gola { stroke: #8a8679; }
+    }
+  </style>
+  <path class="gi" stroke-width="1.3" stroke-linejoin="round" d="M10.5 17.5h11c2.8 0 4.5 2 4.5 4.6v6.4c0 1.4-1 2.5-2.4 2.5H8.4C7 31 6 29.9 6 28.5v-6.4c0-2.6 1.7-4.6 4.5-4.6Z"/>
+  <path class="gola" fill="none" stroke-width="1.3" stroke-linecap="round" d="M12.5 17.8 18 24.5M19.5 17.8 14 24.5"/>
   <path fill="#7a3fc0" d="M6.6 23.6h18.8v3.4H6.6Z"/>
   <path fill="#7a3fc0" d="m14.6 26.6-1.6 4 1.9.4 1.1-3.4 1.1 3.4 1.9-.4-1.6-4Z"/>
-  <path fill="url(#p)" d="M16 1.5c7 0 11.6 3.9 11.6 9.4 0 5.2-3.8 8.3-11.6 8.3S4.4 16.1 4.4 10.9C4.4 5.4 9 1.5 16 1.5Z"/>
-  <circle cx="11.8" cy="10.8" r="2.3" fill="#fdfcf9"/>
-  <circle cx="20.2" cy="10.8" r="2.3" fill="#fdfcf9"/>
+  <path class="pele" d="M16 1.5c7 0 11.6 3.9 11.6 9.4 0 5.2-3.8 8.3-11.6 8.3S4.4 16.1 4.4 10.9C4.4 5.4 9 1.5 16 1.5Z"/>
+  <circle class="olho" cx="11.8" cy="10.8" r="2.3"/>
+  <circle class="olho" cx="20.2" cy="10.8" r="2.3"/>
 </svg>

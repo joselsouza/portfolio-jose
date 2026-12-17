@@ -154,7 +154,49 @@
 
       <main id="content" tabindex="-1">
         <section class="block hero" id="inicio" aria-labelledby="hero-title">
-          <img class="hero-mascot" src="media/mascote.svg" alt="" aria-hidden="true" width="240" height="260" decoding="async" />
+          <svg class="hero-mascot" viewBox="0 0 240 260" width="240" height="260" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="mc-pele" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" style="stop-color: var(--mc-pele-1, #4a4842)" />
+                <stop offset="1" style="stop-color: var(--mc-pele-2, #151514)" />
+              </linearGradient>
+              <linearGradient id="mc-gi" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" style="stop-color: var(--mc-gi-1, #ffffff)" />
+                <stop offset="1" style="stop-color: var(--mc-gi-2, #e9e4d8)" />
+              </linearGradient>
+              <linearGradient id="mc-faixa" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#8a52d0" />
+                <stop offset="1" stop-color="#6a33ad" />
+              </linearGradient>
+              <radialGradient id="mc-sombra" cx=".5" cy=".5" r=".5">
+                <stop offset="0" style="stop-color: var(--mc-sombra, #151514); stop-opacity: 0.22" />
+                <stop offset="1" style="stop-color: var(--mc-sombra, #151514); stop-opacity: 0" />
+              </radialGradient>
+            </defs>
+            <ellipse cx="120" cy="244" rx="82" ry="12" fill="url(#mc-sombra)" />
+            <g style="stroke: var(--mc-linha, #b9b09c)" stroke-width="3" stroke-linejoin="round">
+              <path fill="url(#mc-gi)" d="M62 150c-16 6-28 24-30 46-1 10 12 14 18 6l20-30Z" />
+              <path fill="url(#mc-gi)" d="M178 150c16 6 28 24 30 46 1 10-12 14-18 6l-20-30Z" />
+            </g>
+            <circle cx="40" cy="201" r="10" fill="url(#mc-pele)" />
+            <circle cx="200" cy="201" r="10" fill="url(#mc-pele)" />
+            <path fill="url(#mc-gi)" style="stroke: var(--mc-linha, #b9b09c)" stroke-width="3" stroke-linejoin="round" d="M86 132h68c18 0 30 14 30 32v50c0 13-10 22-23 22H79c-13 0-23-9-23-22v-50c0-18 12-32 30-32Z" />
+            <path fill="url(#mc-pele)" d="M98 132h44l-22 32Z" />
+            <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path style="stroke: var(--mc-linha, #b9b09c)" stroke-width="14" d="M98 133 134 186" />
+              <path style="stroke: var(--mc-gola-1, #ffffff)" stroke-width="8" d="M98 133 134 186" />
+              <path style="stroke: var(--mc-linha, #b9b09c)" stroke-width="14" d="M142 133 106 186" />
+              <path style="stroke: var(--mc-gola-2, #f6f3ec)" stroke-width="8" d="M142 133 106 186" />
+            </g>
+            <rect x="56" y="186" width="128" height="18" rx="6" fill="url(#mc-faixa)" />
+            <path fill="#5c2a99" d="m112 200-12 32c-1 4 2 7 6 6l10-3 4-29Zm16 0 12 32c1 4-2 7-6 6l-10-3-4-29Z" />
+            <path fill="url(#mc-faixa)" d="m112 200-11 30 13-4 4-26Zm16 0 11 30-13-4-4-26Z" />
+            <rect x="108" y="182" width="24" height="24" rx="7" fill="#7a3fc0" stroke="#5c2a99" stroke-width="2" />
+            <path fill="url(#mc-pele)" d="M120 18c46 0 74 26 74 62 0 34-24 54-74 54S46 114 46 80c0-36 28-62 74-62Z" />
+            <ellipse cx="94" cy="44" rx="22" ry="9" fill="#fff" style="opacity: var(--mc-brilho, 0.16)" transform="rotate(-18 94 44)" />
+            <circle cx="98" cy="80" r="12" style="fill: var(--mc-olho, #fdfcf9)" />
+            <circle cx="142" cy="80" r="12" style="fill: var(--mc-olho, #fdfcf9)" />
+          </svg>
           <p class="hero-kicker">
             <span data-l="pt">Desenvolvedor Full Stack · RJ</span><span data-l="en">Full Stack Developer · RJ</span>
           </p>

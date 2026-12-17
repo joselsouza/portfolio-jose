@@ -1413,6 +1413,36 @@ h4 {
 
 /* ===== Mascote: personagem de kimono branco com faixa roxa ===== */
 
+/* Cores do mascote: claro = personagem preto e kimono branco; escuro = personagem branco e kimono preto.
+   Os valores do tema claro são os padrões dentro do próprio SVG. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --mc-pele-1: #ffffff;
+    --mc-pele-2: #cfccc3;
+    --mc-olho: #151514;
+    --mc-brilho: 0.5;
+    --mc-gi-1: #34322d;
+    --mc-gi-2: #1c1b18;
+    --mc-linha: #6a675d;
+    --mc-gola-1: #3d3b35;
+    --mc-gola-2: #2c2a26;
+    --mc-sombra: #ecebe6;
+  }
+}
+
+:root[data-theme='dark'] {
+  --mc-pele-1: #ffffff;
+  --mc-pele-2: #cfccc3;
+  --mc-olho: #151514;
+  --mc-brilho: 0.5;
+  --mc-gi-1: #34322d;
+  --mc-gi-2: #1c1b18;
+  --mc-linha: #6a675d;
+  --mc-gola-1: #3d3b35;
+  --mc-gola-2: #2c2a26;
+  --mc-sombra: #ecebe6;
+}
+
 .hero {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
