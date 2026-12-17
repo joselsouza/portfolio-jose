@@ -1058,10 +1058,6 @@ h4 {
   column-gap: clamp(24px, 5vw, 56px);
 }
 
-.xp-item + .xp-item {
-  margin-top: clamp(36px, 5vw, 52px);
-}
-
 .xp-company {
   grid-column: 1;
   margin: 0 0 10px;
@@ -1103,10 +1099,6 @@ h4 {
   white-space: normal;
 }
 
-.xp-meta .status {
-  margin-top: 8px;
-}
-
 .xp-points {
   grid-column: 2;
   margin: 0;
@@ -1125,13 +1117,6 @@ h4 {
 
 .xp-points strong {
   color: var(--fg);
-}
-
-.xp-company-kind {
-  grid-column: 1;
-  margin: -6px 0 14px;
-  color: var(--accent-text);
-  font-size: var(--fs-mono);
 }
 
 /* Linha do tempo interna (empresa com mais de um cargo) */
