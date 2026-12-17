@@ -354,6 +354,57 @@ strong {
   font-weight: 600;
 }
 
+/* Hero (Fase 3) */
+
+.hero {
+  padding-top: clamp(0px, 2vw, 16px);
+}
+
+.hero-kicker {
+  margin: 0 0 clamp(16px, 2.5vw, 24px);
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono);
+  letter-spacing: 0.02em;
+}
+
+.hero .hero-title {
+  margin: 0;
+  overflow-wrap: break-word;
+}
+
+.hero-lede {
+  max-width: 32ch;
+  margin: clamp(20px, 3vw, 32px) 0 0;
+  color: var(--fg);
+  font-size: clamp(1.375rem, 1.1rem + 1.2vw, 2rem);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.hero-about {
+  max-width: 62ch;
+  margin-top: clamp(40px, 6vw, 64px);
+  padding-top: clamp(24px, 3vw, 32px);
+  border-top: 1px solid var(--line);
+}
+
+.hero-about p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.hero-about strong,
+.hero-about a {
+  color: var(--fg);
+}
+
+.hero-about .cv {
+  margin-top: 24px;
+}
+
 .projects {
   list-style: none;
   margin: 0;
@@ -490,10 +541,6 @@ h4 {
 
 .stack .tags {
   margin: 0;
-}
-
-.prose .cv {
-  margin-top: 28px;
 }
 
 .foot {
