@@ -1430,3 +1430,28 @@ h4 {
     transform: rotate(-8deg) translateY(-1px);
   }
 }
+
+/* ===== Fase 8: entrada suave das seções ===== */
+/* A classe .reveal-on só é posta pelo JS; sem JS (ou com movimento reduzido) nada fica escondido. */
+
+@media (prefers-reduced-motion: no-preference) {
+  .reveal-on .reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    transition:
+      opacity 0.6s ease-out,
+      transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  .reveal-on .reveal.is-in {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media print {
+  .reveal-on .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}

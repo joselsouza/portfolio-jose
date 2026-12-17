@@ -1,0 +1,28 @@
+# José Neto
+
+> Desenvolvedor Full Stack no RJ (Brasil). Aplicações Web + IA: constrói aplicações web completas, do back-end à interface, e integra IA para resolver problemas reais. Trabalha com TypeScript de ponta a ponta (Node.js no back-end, React no front-end) e Python para projetos com IA.
+
+Site pessoal em português e inglês: https://joseluisneto.com.br/
+
+## Perfil
+
+- Formação: Análise e Desenvolvimento de Sistemas na Universidade Veiga de Almeida (2025 a 2027, em curso).
+- Idiomas: português (nativo) e inglês (avançado).
+- Experiência: CMX Tecnologia, como Analista de TI Jr. (mai. de 2025 a set. de 2026) e Estagiário de TI (fev. a abr. de 2025), com automações em n8n, agentes de IA, integrações com APIs e banco de dados vetorial para agentes RAG.
+- Stack: Node.js, TypeScript, Express, Prisma, Zod, React, Vite, PWA, HTML, CSS, PostgreSQL, Supabase, IndexedDB, Vitest, Docker, GitHub Actions, Cloudflare, Python, Gemini API, FAISS, RAG, n8n.
+
+## Projetos
+
+- [AngraFight](https://gestao.angrafight.com.br): sistema de gestão para academia de Jiu-Jitsu, feito de ponta a ponta. Cadastro de alunos, planos, mensalidades com cobrança automática via Asaas, controle de inadimplência, graduação por frequência, presença por reconhecimento facial no navegador (as fotos não saem do aparelho), portal do aluno e notificações push. Monorepo TypeScript com Node.js, Express, Prisma, PostgreSQL, React e Zod.
+- [AngraFight Timer](https://timer.angrafight.com.br): timer de rounds para treinos de luta. A TV exibe o cronômetro e o celular vira controle remoto, pareado por QR code, via relay WebSocket em Cloudflare Workers com Durable Objects. Roda no navegador da TV e como app para Android TV e Fire TV.
+- [Caderno virtual (meuCaderno)](https://meucaderno.joseluisneto.com.br): caderno digital para escrever à mão (PWA), com caneta sensível à pressão e PDFs anotáveis. Offline primeiro (IndexedDB) e sincronizado com o Supabase após login com Google. Código: https://github.com/joselsouza/caderno-virtual
+- [Landing page da Jéssica Souza](https://jessicajornalista.com.br): portfólio de uma jornalista, feito como freelance, com galeria de matérias por veículo e contato direto. Código: https://github.com/joselsouza/portfolio-jessica
+- [Atlas: Agente RAG](https://github.com/joselsouza/agenterag): agente em Python que responde perguntas sobre o Oscar 2026 a partir de uma base local, com embeddings da API do Gemini e busca por similaridade no FAISS. Projeto final do curso "Agents For Everything".
+
+## Contato
+
+- E-mail: joselsouza2@gmail.com
+- GitHub: https://github.com/joselsouza
+- LinkedIn: https://www.linkedin.com/in/joseluisneto/
+- Currículo (PT): https://joseluisneto.com.br/cv/CV_JOSELUIS.pdf
+- Currículo (EN): https://joseluisneto.com.br/cv/CV_JOSELUIS_EN.pdf
