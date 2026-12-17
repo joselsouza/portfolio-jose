@@ -628,6 +628,51 @@
           </p>
 
           <div class="contact-email">
+            <svg class="contact-mascot" viewBox="0 0 240 260" width="64" height="69" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="mcc-pele" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" style="stop-color: var(--mc-pele-1, #4a4842)" />
+                  <stop offset="1" style="stop-color: var(--mc-pele-2, #151514)" />
+                </linearGradient>
+                <linearGradient id="mcc-gi" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" style="stop-color: var(--mc-gi-1, #ffffff)" />
+                  <stop offset="1" style="stop-color: var(--mc-gi-2, #e9e4d8)" />
+                </linearGradient>
+                <linearGradient id="mcc-faixa" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#8a52d0" />
+                  <stop offset="1" stop-color="#6a33ad" />
+                </linearGradient>
+                <radialGradient id="mcc-sombra" cx=".5" cy=".5" r=".5">
+                  <stop offset="0" style="stop-color: var(--mc-sombra, #151514); stop-opacity: 0.22" />
+                  <stop offset="1" style="stop-color: var(--mc-sombra, #151514); stop-opacity: 0" />
+                </radialGradient>
+              </defs>
+              <ellipse cx="120" cy="244" rx="82" ry="12" fill="url(#mcc-sombra)" />
+              <g style="stroke: var(--mc-linha, #b9b09c)" stroke-width="3" stroke-linejoin="round">
+                <path fill="url(#mcc-gi)" d="M62 150c-16 6-28 24-30 46-1 10 12 14 18 6l20-30Z" />
+              </g>
+              <circle cx="40" cy="201" r="10" fill="url(#mcc-pele)" />
+              <g class="contact-wave">
+                <path fill="url(#mcc-gi)" style="stroke: var(--mc-linha, #b9b09c)" stroke-width="3" stroke-linejoin="round" d="M160 152c4-20 14-40 26-56 6-8 24-4 22 8l-16 56Z" />
+                <circle cx="200" cy="88" r="13" fill="url(#mcc-pele)" />
+              </g>
+              <path fill="url(#mcc-gi)" style="stroke: var(--mc-linha, #b9b09c)" stroke-width="3" stroke-linejoin="round" d="M86 132h68c18 0 30 14 30 32v50c0 13-10 22-23 22H79c-13 0-23-9-23-22v-50c0-18 12-32 30-32Z" />
+              <path fill="url(#mcc-pele)" d="M98 132h44l-22 32Z" />
+              <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path style="stroke: var(--mc-linha, #b9b09c)" stroke-width="14" d="M98 133 134 186" />
+                <path style="stroke: var(--mc-gola-1, #ffffff)" stroke-width="8" d="M98 133 134 186" />
+                <path style="stroke: var(--mc-linha, #b9b09c)" stroke-width="14" d="M142 133 106 186" />
+                <path style="stroke: var(--mc-gola-2, #f6f3ec)" stroke-width="8" d="M142 133 106 186" />
+              </g>
+              <rect x="56" y="186" width="128" height="18" rx="6" fill="url(#mcc-faixa)" />
+              <path fill="#5c2a99" d="m112 200-12 32c-1 4 2 7 6 6l10-3 4-29Zm16 0 12 32c1 4-2 7-6 6l-10-3-4-29Z" />
+              <path fill="url(#mcc-faixa)" d="m112 200-11 30 13-4 4-26Zm16 0 11 30-13-4-4-26Z" />
+              <rect x="108" y="182" width="24" height="24" rx="7" fill="#7a3fc0" stroke="#5c2a99" stroke-width="2" />
+              <path fill="url(#mcc-pele)" d="M120 18c46 0 74 26 74 62 0 34-24 54-74 54S46 114 46 80c0-36 28-62 74-62Z" />
+              <ellipse cx="94" cy="44" rx="22" ry="9" fill="#fff" style="opacity: var(--mc-brilho, 0.16)" transform="rotate(-18 94 44)" />
+              <circle cx="98" cy="80" r="12" style="fill: var(--mc-olho, #fdfcf9)" />
+              <circle cx="142" cy="80" r="12" style="fill: var(--mc-olho, #fdfcf9)" />
+            </svg>
             <a class="contact-address" id="contact-address" href="mailto:joselsouza2@gmail.com">joselsouza2@gmail.com</a>
             <div class="contact-copy">
               <button type="button" class="btn-pill copy-btn" data-copy-target="contact-address">
