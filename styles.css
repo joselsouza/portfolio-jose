@@ -1135,6 +1135,13 @@ h4 {
 /* Nomes longos ganham um adesivo maior para caber sem quebrar a palavra. */
 .sticker.sticker--long { --s: 94px; }
 
+/* Telas largas: adesivos um pouco maiores para as fileiras ficarem equilibradas. */
+@media (min-width: 1080px) {
+  .sticker {
+    --k: 1.2;
+  }
+}
+
 /* Face do adesivo: o canto inferior direito é cortado para dar lugar à aba descolada. */
 .sticker-face {
   position: absolute;
