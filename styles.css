@@ -1199,14 +1199,53 @@ h4 {
   letter-spacing: -0.01em;
 }
 
+/* Hover: giro de 360° como uma moeda (classe .is-flipping posta pelo JS).
+   O giro passa por 90° exatamente em 30% e por 270° em 70%; nesse intervalo o verso
+   fica de frente e o conteúdo é espelhado de volta, para o logo não aparecer invertido. */
 @media (prefers-reduced-motion: no-preference) {
-  .sticker {
-    transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+  .sticker.is-flipping {
+    z-index: 1;
+    animation: sticker-coin 0.7s linear;
   }
 
-  .sticker:hover {
-    z-index: 1;
-    transform: translateY(var(--y)) rotate(0deg) scale(1.1);
+  .sticker.is-flipping .sticker-face > * {
+    animation: sticker-coin-face 0.7s step-end;
+  }
+}
+
+@keyframes sticker-coin {
+  0% {
+    transform: translateY(var(--y)) perspective(600px) rotateY(0deg) rotate(var(--r));
+    animation-timing-function: cubic-bezier(0.5, 0, 0.6, 0.4);
+  }
+
+  30% {
+    transform: translateY(var(--y)) perspective(600px) rotateY(90deg) rotate(var(--r));
+    animation-timing-function: linear;
+  }
+
+  70% {
+    transform: translateY(var(--y)) perspective(600px) rotateY(270deg) rotate(var(--r));
+    animation-timing-function: cubic-bezier(0.4, 0.6, 0.5, 1);
+  }
+
+  100% {
+    transform: translateY(var(--y)) perspective(600px) rotateY(360deg) rotate(var(--r));
+  }
+}
+
+@keyframes sticker-coin-face {
+  0% {
+    transform: none;
+  }
+
+  30% {
+    transform: scaleX(-1);
+  }
+
+  70%,
+  100% {
+    transform: none;
   }
 }
 

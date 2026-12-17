@@ -217,3 +217,17 @@
   });
   document.documentElement.classList.add('reveal-on');
 })();
+
+// ===== Stack: giro de moeda no hover dos adesivos =====
+// A classe fica até o fim da animação, para o giro sempre completar a volta.
+(function () {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.querySelectorAll('.sticker').forEach(function (s) {
+    s.addEventListener('mouseenter', function () {
+      s.classList.add('is-flipping');
+    });
+    s.addEventListener('animationend', function (e) {
+      if (e.animationName === 'sticker-coin') s.classList.remove('is-flipping');
+    });
+  });
+})();
