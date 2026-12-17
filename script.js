@@ -111,7 +111,7 @@
       io.observe(el);
     });
 
-    // O rodapé (Contato) é curto e não alcança o meio da tela: ativa ao chegar no fim da página.
+    // A seção Contato é a última e pode não alcançar o meio da tela: ativa ao chegar no fim da página.
     var sentinel = document.createElement('div');
     sentinel.setAttribute('aria-hidden', 'true');
     sentinel.style.height = '1px';
@@ -146,5 +146,48 @@
         video.pause();
       }
     });
+  });
+})();
+
+// ===== Fase 7: copiar e-mail do Contato =====
+(function () {
+  var btn = document.querySelector('.copy-btn');
+  var status = document.getElementById('copy-status');
+  if (!btn || !status) return;
+  var target = document.getElementById(btn.dataset.copyTarget);
+  if (!target) return;
+  var timer;
+
+  function say(pt, en) {
+    status.textContent = document.documentElement.dataset.lang === 'en' ? en : pt;
+    clearTimeout(timer);
+    timer = setTimeout(function () {
+      status.textContent = '';
+    }, 2500);
+  }
+
+  // Sem a API de área de transferência: seleciona o e-mail para o usuário copiar.
+  function fallback() {
+    var sel = window.getSelection && window.getSelection();
+    if (sel && document.createRange) {
+      var range = document.createRange();
+      range.selectNodeContents(target);
+      sel.removeAllRanges();
+      sel.addRange(range);
+      say('Selecionado: use Ctrl+C', 'Selected: press Ctrl+C');
+    } else {
+      window.location.href = target.href;
+    }
+  }
+
+  btn.addEventListener('click', function () {
+    var text = target.textContent.trim();
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        say('Copiado!', 'Copied!');
+      }, fallback);
+    } else {
+      fallback();
+    }
   });
 })();
