@@ -1261,3 +1261,140 @@ h4 {
     margin-left: 22px;
   }
 }
+
+/* ===== Fase 6: stack (adesivos) ===== */
+
+:root {
+  --sticker-paper: #fdfcf9;
+  --sticker-back: #d9d4c7;
+  --sticker-ink: #151514;
+  --sticker-edge: rgba(21, 21, 20, 0.1);
+}
+
+.stack .stickers {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin: 0;
+  padding: 10px 0;
+  list-style: none;
+}
+
+.sticker {
+  --s: 104px;
+  --r: 0deg;
+  --y: 0px;
+  position: relative;
+  flex: none;
+  width: var(--s);
+  height: var(--s);
+  transform: translateY(var(--y)) rotate(calc(var(--r) * var(--flip, 1)));
+  filter: drop-shadow(0 1px 1px rgba(21, 21, 20, 0.14)) drop-shadow(0 6px 10px rgba(21, 21, 20, 0.12));
+}
+
+/* Variação "solta": tamanhos, rotações e deslocamentos diferentes. */
+.sticker:nth-child(3n + 1) { --s: 112px; }
+.sticker:nth-child(4n + 2) { --s: 94px; }
+.sticker:nth-child(5n + 3) { --s: 120px; }
+.sticker:nth-child(odd) { --r: -7deg; }
+.sticker:nth-child(even) { --r: 6deg; }
+.sticker:nth-child(3n) { --r: -3deg; --y: 6px; }
+.sticker:nth-child(4n + 1) { --r: 9deg; --y: -4px; }
+.sticker:nth-child(5n + 2) { --r: -11deg; --y: 3px; }
+
+/* Grupos pares espelham as rotações e trocam os tamanhos, para as fileiras não se repetirem. */
+.stack > div:nth-child(even) .sticker { --flip: -1; }
+.stack > div:nth-child(even) .sticker:nth-child(3n + 1) { --s: 98px; }
+.stack > div:nth-child(even) .sticker:nth-child(3n + 2) { --s: 116px; }
+.stack > div:nth-child(3n) .sticker:nth-child(2n) { --y: -5px; }
+
+/* Face do adesivo: o canto inferior direito é cortado para dar lugar à aba descolada. */
+.sticker-face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 14%;
+  border-radius: 50%;
+  background: var(--sticker-paper);
+  box-shadow: inset 0 0 0 1px var(--sticker-edge), inset 0 0 0 5px var(--sticker-paper),
+    inset 0 0 0 6px var(--sticker-edge);
+  color: var(--sticker-ink);
+  clip-path: polygon(0 0, 100% 0, 100% 68%, 68% 100%, 0 100%);
+}
+
+/* Aba: o pedaço cortado, espelhado sobre a linha de dobra (x + y = 168%).
+   A caixa cobre só a área da aba (32%) para não gerar rolagem horizontal. */
+.sticker::after {
+  content: '';
+  position: absolute;
+  top: 68%;
+  left: 68%;
+  width: 32%;
+  height: 32%;
+  background: linear-gradient(135deg, #fff 0%, var(--sticker-back) 50%);
+  clip-path: polygon(0 0, 100% 0, 0 100%);
+  -webkit-mask-image: radial-gradient(circle calc(var(--s) / 2) at 156.25% 156.25%, #000 99%, transparent 100%);
+  mask-image: radial-gradient(circle calc(var(--s) / 2) at 156.25% 156.25%, #000 99%, transparent 100%);
+}
+
+.sticker img {
+  display: block;
+  width: 36%;
+  height: auto;
+}
+
+.sticker-name {
+  max-width: 100%;
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  line-height: 1.15;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.sticker--text .sticker-name {
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sticker {
+    transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  .sticker:hover {
+    z-index: 1;
+    transform: translateY(var(--y)) rotate(0deg) scale(1.08);
+  }
+}
+
+@media (max-width: 640px) {
+  .stack .stickers {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(88px, 1fr));
+    justify-items: center;
+    gap: 12px;
+  }
+
+  .stack > div .stickers .sticker:nth-child(n) {
+    --s: 88px;
+    --r: 0deg;
+    --y: 0px;
+  }
+
+  .sticker img {
+    width: 32%;
+  }
+
+  .sticker-name {
+    font-size: 0.625rem;
+  }
+}
