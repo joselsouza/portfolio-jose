@@ -145,48 +145,75 @@
 
           <ol class="projects">
             <li class="project">
-              <div class="project-head">
-                <h3>AngraFight</h3>
-                <span class="date">
-                  <span data-l="pt">nov. de 2026</span><span data-l="en">Nov 2026</span>
-                </span>
+              <div class="project-text">
+                <div class="project-head">
+                  <h3>AngraFight</h3>
+                  <p class="project-meta">
+                    <span class="date"><span data-l="pt">nov. de 2026</span><span data-l="en">Nov 2026</span></span>
+                    <span class="status">online</span>
+                  </p>
+                </div>
+                <p class="project-kind">
+                  <span data-l="pt">Sistema de gestão para academia de Jiu-Jitsu</span>
+                  <span data-l="en">Management system for a Jiu-Jitsu academy</span>
+                </p>
+                <p data-l="pt">
+                  Desenvolvi de ponta a ponta o sistema que administra a academia AngraFight: cadastro de alunos,
+                  planos, mensalidades com cobrança automática via Asaas, controle de inadimplência e
+                  acompanhamento de graduação por frequência. A presença é registrada por
+                  <strong>reconhecimento facial no navegador</strong>, rodando em um Web Worker; as fotos não
+                  saem do aparelho, só os vetores numéricos vão ao servidor. Os alunos têm um portal próprio e
+                  recebem notificações push. É um
+                  <strong>monorepo em TypeScript</strong>: API em Node.js com Express e Prisma, frontend em React
+                  e um pacote compartilhado com os schemas Zod, validados dos dois lados.
+                </p>
+                <p data-l="en">
+                  I built, end to end, the system that runs the AngraFight academy: student records, plans,
+                  monthly fees with automatic billing through Asaas, overdue tracking and belt promotion based
+                  on attendance. Attendance is recorded with <strong>in-browser face recognition</strong> running
+                  in a Web Worker; photos never leave the device, only numeric vectors reach the server. Students
+                  get their own portal and push notifications. It is a
+                  <strong>TypeScript monorepo</strong>: a Node.js API with Express and Prisma, a React frontend and
+                  a shared package with Zod schemas validated on both sides.
+                </p>
+                <ul class="tags" aria-label="Tecnologias" data-label-en="Technologies">
+                  <li>TypeScript</li><li>Node.js</li><li>Express 5</li><li>Prisma</li><li>PostgreSQL</li><li>Zod</li>
+                  <li>React 19</li><li>Vite</li><li>face-api.js</li><li>Docker</li>
+                </ul>
+                <p class="links">
+                  <a class="btn-pill demo-toggle" href="media/angrafight-demo.mp4" aria-controls="demo-angrafight" aria-expanded="false">
+                    <span data-l="pt">Ver demonstração</span><span data-l="en">Watch demo</span> <span class="arrow arrow--play" aria-hidden="true">▸</span>
+                  </a>
+                  <a class="btn-pill" href="https://angrafight.pages.dev" target="_blank" rel="noopener">
+                    <span data-l="pt">Ver no ar</span><span data-l="en">Live app</span> <span class="arrow" aria-hidden="true">↗</span>
+                  </a>
+                </p>
               </div>
-              <p class="project-kind">
-                <span data-l="pt">Sistema de gestão para academia de Jiu-Jitsu</span>
-                <span data-l="en">Management system for a Jiu-Jitsu academy</span>
-              </p>
-              <p data-l="pt">
-                Desenvolvi de ponta a ponta o sistema que administra a academia AngraFight: cadastro de alunos,
-                planos, mensalidades com cobrança automática via Asaas, controle de inadimplência e
-                acompanhamento de graduação por frequência. A presença é registrada por
-                <strong>reconhecimento facial no navegador</strong>, rodando em um Web Worker; as fotos não
-                saem do aparelho, só os vetores numéricos vão ao servidor. Os alunos têm um portal próprio e
-                recebem notificações push. É um
-                <strong>monorepo em TypeScript</strong>: API em Node.js com Express e Prisma, frontend em React
-                e um pacote compartilhado com os schemas Zod, validados dos dois lados.
-              </p>
-              <p data-l="en">
-                I built, end to end, the system that runs the AngraFight academy: student records, plans,
-                monthly fees with automatic billing through Asaas, overdue tracking and belt promotion based
-                on attendance. Attendance is recorded with <strong>in-browser face recognition</strong> running
-                in a Web Worker; photos never leave the device, only numeric vectors reach the server. Students
-                get their own portal and push notifications. It is a
-                <strong>TypeScript monorepo</strong>: a Node.js API with Express and Prisma, a React frontend and
-                a shared package with Zod schemas validated on both sides.
-              </p>
-              <ul class="tags" aria-label="Tecnologias">
-                <li>TypeScript</li><li>Node.js</li><li>Express 5</li><li>Prisma</li><li>PostgreSQL</li><li>Zod</li>
-                <li>React 19</li><li>Vite</li><li>face-api.js</li><li>Docker</li>
-              </ul>
-              <p class="links">
-                <a class="btn-pill demo-toggle" href="media/angrafight-demo.mp4" aria-controls="demo-angrafight" aria-expanded="false">
-                  <span data-l="pt">Ver demonstração</span><span data-l="en">Watch demo</span> <span class="arrow arrow--play" aria-hidden="true">▸</span>
+              <figure class="project-card window">
+                <div class="window-bar">
+                  <span class="window-icon" aria-hidden="true">
+                    <svg viewBox="0 0 16 16"><rect x="1.5" y="2.5" width="13" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" /><path d="M1.5 6h13" stroke="currentColor" stroke-width="1.5" /></svg>
+                  </span>
+                  <span class="window-title">gestao.angrafight.com.br</span>
+                </div>
+                <a class="card-shot card-shot--play demo-toggle" href="media/angrafight-demo.mp4" aria-controls="demo-angrafight" aria-expanded="false">
+                  <img
+                    src="media/angrafight-gestao.webp"
+                    width="800"
+                    height="500"
+                    loading="lazy"
+                    decoding="async"
+                    alt="Tela de entrada do AngraFight: logo da academia e formulário de login da área administrativa."
+                    data-alt-pt="Tela de entrada do AngraFight: logo da academia e formulário de login da área administrativa."
+                    data-alt-en="AngraFight sign-in screen: the academy logo and the admin login form."
+                  />
+                  <span class="card-play">
+                    <span class="arrow" aria-hidden="true">▸</span>
+                    <span data-l="pt">Ver demonstração</span><span data-l="en">Watch demo</span>
+                  </span>
                 </a>
-                <a class="btn-pill" href="https://angrafight.pages.dev" target="_blank" rel="noopener">
-                  <span data-l="pt">Ver no ar</span><span data-l="en">Live app</span> <span class="arrow" aria-hidden="true">↗</span>
-                </a>
-              </p>
-              <figure class="demo window" id="demo-angrafight" hidden>
+              </figure>
+              <figure class="demo window project-demo" id="demo-angrafight" hidden>
                 <div class="window-bar" aria-hidden="true">
                   <span class="window-icon">
                     <svg viewBox="0 0 16 16"><rect x="1.5" y="3" width="13" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" /><path d="M6.5 6v4l3.5-2z" fill="currentColor" /></svg>
@@ -205,156 +232,275 @@
             </li>
 
             <li class="project">
-              <div class="project-head">
-                <h3>AngraFight Timer</h3>
-                <span class="date">
-                  <span data-l="pt">dez. de 2026</span><span data-l="en">Dec 2026</span>
-                </span>
+              <div class="project-text">
+                <div class="project-head">
+                  <h3>AngraFight Timer</h3>
+                  <p class="project-meta">
+                    <span class="date"><span data-l="pt">dez. de 2026</span><span data-l="en">Dec 2026</span></span>
+                    <span class="status">online</span>
+                  </p>
+                </div>
+                <p class="project-kind">
+                  <span data-l="pt">Timer de rounds para academias (TV + celular)</span>
+                  <span data-l="en">Round timer for gyms (TV + phone)</span>
+                </p>
+                <p data-l="pt">
+                  Timer de rounds para treinos de luta: a <strong>TV exibe o cronômetro</strong> e o
+                  <strong>celular vira o controle remoto</strong>, pareados por QR code, sem instalar nada no
+                  celular. A TV é a dona do relógio e o celular só envia comandos, que passam por um relay
+                  <strong>WebSocket</strong> em Cloudflare Workers com Durable Objects. Roda no navegador de
+                  qualquer TV e também como app para Android TV e Fire TV.
+                </p>
+                <p data-l="en">
+                  A round timer for combat sports training: the <strong>TV shows the clock</strong> and the
+                  <strong>phone becomes the remote</strong>, paired by QR code, with nothing to install on the
+                  phone. The TV owns the clock and the phone only sends commands, which go through a
+                  <strong>WebSocket</strong> relay on Cloudflare Workers with Durable Objects. It runs in any TV
+                  browser and as an Android TV and Fire TV app.
+                </p>
+                <ul class="tags" aria-label="Tecnologias" data-label-en="Technologies">
+                  <li>TypeScript</li><li>Vite</li><li>WebSocket</li><li>Cloudflare Workers</li>
+                  <li>Durable Objects</li><li>Capacitor</li><li>Vitest</li>
+                </ul>
+                <p class="links">
+                  <a class="btn-pill" href="https://timer.angrafight.com.br" target="_blank" rel="noopener">
+                    <span data-l="pt">Ver no ar</span><span data-l="en">Live app</span> <span class="arrow" aria-hidden="true">↗</span>
+                  </a>
+                  <a class="btn-pill" href="https://timer.angrafight.com.br/#/app" target="_blank" rel="noopener">
+                    <span data-l="pt">App Android TV</span><span data-l="en">Android TV app</span> <span class="arrow" aria-hidden="true">↗</span>
+                  </a>
+                </p>
               </div>
-              <p class="project-kind">
-                <span data-l="pt">Timer de rounds para academias (TV + celular)</span>
-                <span data-l="en">Round timer for gyms (TV + phone)</span>
-              </p>
-              <p data-l="pt">
-                Timer de rounds para treinos de luta: a <strong>TV exibe o cronômetro</strong> e o
-                <strong>celular vira o controle remoto</strong>, pareados por QR code, sem instalar nada no
-                celular. A TV é a dona do relógio e o celular só envia comandos, que passam por um relay
-                <strong>WebSocket</strong> em Cloudflare Workers com Durable Objects. Roda no navegador de
-                qualquer TV e também como app para Android TV e Fire TV.
-              </p>
-              <p data-l="en">
-                A round timer for combat sports training: the <strong>TV shows the clock</strong> and the
-                <strong>phone becomes the remote</strong>, paired by QR code, with nothing to install on the
-                phone. The TV owns the clock and the phone only sends commands, which go through a
-                <strong>WebSocket</strong> relay on Cloudflare Workers with Durable Objects. It runs in any TV
-                browser and as an Android TV and Fire TV app.
-              </p>
-              <ul class="tags" aria-label="Tecnologias">
-                <li>TypeScript</li><li>Vite</li><li>WebSocket</li><li>Cloudflare Workers</li>
-                <li>Durable Objects</li><li>Capacitor</li><li>Vitest</li>
-              </ul>
-              <p class="links">
-                <a class="btn-pill" href="https://timer.angrafight.com.br" target="_blank" rel="noopener">
-                  <span data-l="pt">Ver no ar</span><span data-l="en">Live app</span> <span class="arrow" aria-hidden="true">↗</span>
-                </a>
-                <a class="btn-pill" href="https://timer.angrafight.com.br/#/app" target="_blank" rel="noopener">
-                  <span data-l="pt">App Android TV</span><span data-l="en">Android TV app</span> <span class="arrow" aria-hidden="true">↗</span>
-                </a>
-              </p>
+              <figure class="project-card window">
+                <div class="window-bar">
+                  <span class="window-icon" aria-hidden="true">
+                    <svg viewBox="0 0 16 16"><rect x="1.5" y="2.5" width="13" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5" /><path d="M5.5 14h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /></svg>
+                  </span>
+                  <span class="window-title">timer.angrafight.com.br</span>
+                </div>
+                <div class="card-shot">
+                  <img
+                    src="media/angrafight-timer.webp"
+                    width="800"
+                    height="500"
+                    loading="lazy"
+                    decoding="async"
+                    alt="Tela do AngraFight Timer na TV: cronômetro em 05:00, pronto para 10 rounds, e QR code para parear o celular como controle."
+                    data-alt-pt="Tela do AngraFight Timer na TV: cronômetro em 05:00, pronto para 10 rounds, e QR code para parear o celular como controle."
+                    data-alt-en="AngraFight Timer on the TV: the clock at 05:00, ready for 10 rounds, and a QR code to pair the phone as the remote."
+                  />
+                </div>
+              </figure>
             </li>
 
             <li class="project">
-              <div class="project-head">
-                <h3>
-                  <span data-l="pt">Caderno virtual</span><span data-l="en">Virtual notebook</span>
-                </h3>
-                <span class="date">
-                  <span data-l="pt">nov. de 2026</span><span data-l="en">Nov 2026</span>
-                </span>
+              <div class="project-text">
+                <div class="project-head">
+                  <h3>
+                    <span data-l="pt">Caderno virtual</span><span data-l="en">Virtual notebook</span>
+                  </h3>
+                  <p class="project-meta">
+                    <span class="date"><span data-l="pt">nov. de 2026</span><span data-l="en">Nov 2026</span></span>
+                    <span class="status">online</span>
+                  </p>
+                </div>
+                <p class="project-kind">
+                  <span data-l="pt">App de anotações à mão (PWA)</span>
+                  <span data-l="en">Handwritten note-taking app (PWA)</span>
+                </p>
+                <p data-l="pt">
+                  Caderno digital para escrever à mão: cadernos com folha lisa ou quadriculada, caneta
+                  com <strong>sensibilidade à pressão</strong>, marca-texto, caixas de texto, seleção por laço e
+                  PDFs anotáveis, organizados em pastas. Funciona <strong>offline primeiro</strong>: tudo é salvo
+                  no aparelho (IndexedDB) e sincronizado com o Supabase depois do login com Google, com cada
+                  usuário isolado por RLS. A caneta desenha, um dedo rola e dois dedos dão zoom.
+                </p>
+                <p data-l="en">
+                  A digital notebook for handwriting: plain or grid notebooks, a
+                  <strong>pressure-sensitive</strong> pen, highlighter, text boxes, lasso selection and annotatable
+                  PDFs, organized into folders. It is <strong>offline-first</strong>: everything is saved on the
+                  device (IndexedDB) and synced to Supabase after Google sign-in, with each user isolated by RLS.
+                  The stylus draws, one finger scrolls and two fingers zoom.
+                </p>
+                <ul class="tags" aria-label="Tecnologias" data-label-en="Technologies">
+                  <li>React 19</li><li>TypeScript</li><li>Vite</li><li>Zustand</li><li>Canvas 2D</li>
+                  <li>pdf.js</li><li>Dexie</li><li>Supabase</li><li>Cloudflare Workers</li>
+                </ul>
+                <p class="links">
+                  <a class="btn-pill" href="https://meucaderno.joseluisneto.com.br" target="_blank" rel="noopener">
+                    <span data-l="pt">Ver no ar</span><span data-l="en">Live app</span> <span class="arrow" aria-hidden="true">↗</span>
+                  </a>
+                  <a class="btn-pill" href="https://github.com/joselsouza/caderno-virtual" target="_blank" rel="noopener">
+                    <span data-l="pt">Código</span><span data-l="en">Source</span> <span class="arrow" aria-hidden="true">↗</span>
+                  </a>
+                </p>
               </div>
-              <p class="project-kind">
-                <span data-l="pt">App de anotações à mão (PWA)</span>
-                <span data-l="en">Handwritten note-taking app (PWA)</span>
-              </p>
-              <p data-l="pt">
-                Caderno digital para escrever à mão: cadernos com folha lisa ou quadriculada, caneta
-                com <strong>sensibilidade à pressão</strong>, marca-texto, caixas de texto, seleção por laço e
-                PDFs anotáveis, organizados em pastas. Funciona <strong>offline primeiro</strong>: tudo é salvo
-                no aparelho (IndexedDB) e sincronizado com o Supabase depois do login com Google, com cada
-                usuário isolado por RLS. A caneta desenha, um dedo rola e dois dedos dão zoom.
-              </p>
-              <p data-l="en">
-                A digital notebook for handwriting: plain or grid notebooks, a
-                <strong>pressure-sensitive</strong> pen, highlighter, text boxes, lasso selection and annotatable
-                PDFs, organized into folders. It is <strong>offline-first</strong>: everything is saved on the
-                device (IndexedDB) and synced to Supabase after Google sign-in, with each user isolated by RLS.
-                The stylus draws, one finger scrolls and two fingers zoom.
-              </p>
-              <ul class="tags" aria-label="Tecnologias">
-                <li>React 19</li><li>TypeScript</li><li>Vite</li><li>Zustand</li><li>Canvas 2D</li>
-                <li>pdf.js</li><li>Dexie</li><li>Supabase</li><li>Cloudflare Workers</li>
-              </ul>
-              <p class="links">
-                <a class="btn-pill" href="https://meucaderno.joseluisneto.com.br" target="_blank" rel="noopener">
-                  <span data-l="pt">Ver no ar</span><span data-l="en">Live app</span> <span class="arrow" aria-hidden="true">↗</span>
-                </a>
-                <a class="btn-pill" href="https://github.com/joselsouza/caderno-virtual" target="_blank" rel="noopener">
-                  <span data-l="pt">Código</span><span data-l="en">Source</span> <span class="arrow" aria-hidden="true">↗</span>
-                </a>
-              </p>
+              <figure class="project-card window">
+                <div class="window-bar">
+                  <span class="window-icon" aria-hidden="true">
+                    <svg viewBox="0 0 16 16"><rect x="3" y="1.5" width="10.5" height="13" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5" /><path d="M1.5 4.5h3M1.5 8h3M1.5 11.5h3M7 5.5h4M7 8.5h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /></svg>
+                  </span>
+                  <span class="window-title">meucaderno.joseluisneto.com.br</span>
+                </div>
+                <div class="card-shot">
+                  <img
+                    src="media/caderno-virtual.webp"
+                    width="800"
+                    height="500"
+                    loading="lazy"
+                    decoding="async"
+                    alt="Tela de login do meuCaderno: “Seus cadernos e PDFs anotados, no iPad e no navegador”, com entrada pela conta Google."
+                    data-alt-pt="Tela de login do meuCaderno: “Seus cadernos e PDFs anotados, no iPad e no navegador”, com entrada pela conta Google."
+                    data-alt-en="meuCaderno sign-in screen: “Your notebooks and annotated PDFs, on iPad and in the browser”, with Google sign-in."
+                  />
+                </div>
+              </figure>
             </li>
 
             <li class="project">
-              <div class="project-head">
-                <h3>
-                  <span data-l="pt">Landing page da Jéssica Souza</span>
-                  <span data-l="en">Landing page for Jéssica Souza</span>
-                </h3>
-                <span class="date">
-                  <span data-l="pt">nov. de 2026</span><span data-l="en">Nov 2026</span>
-                </span>
+              <div class="project-text">
+                <div class="project-head">
+                  <h3>
+                    <span data-l="pt">Landing page da Jéssica Souza</span>
+                    <span data-l="en">Landing page for Jéssica Souza</span>
+                  </h3>
+                  <p class="project-meta">
+                    <span class="date"><span data-l="pt">nov. de 2026</span><span data-l="en">Nov 2026</span></span>
+                    <span class="status">online</span>
+                  </p>
+                </div>
+                <p class="project-kind">
+                  <span data-l="pt">Portfólio para uma jornalista · freelance</span>
+                  <span data-l="en">Portfolio for a journalist · freelance</span>
+                </p>
+                <p data-l="pt">
+                  Criei a landing page da jornalista Jéssica Souza, com passagens por O Globo, Extra, Canal Futura
+                  e BandNews FM. O site reúne apresentação, currículo, uma galeria das matérias publicadas
+                  organizada por veículo e contato direto por WhatsApp e e-mail. Todo o conteúdo fica em um único
+                  arquivo de dados, para que textos e matérias sejam atualizados sem mexer no layout.
+                </p>
+                <p data-l="en">
+                  I built the landing page for journalist Jéssica Souza, who has worked at O Globo, Extra, Canal
+                  Futura and BandNews FM. The site brings together her bio, résumé, a gallery of published stories
+                  grouped by outlet, and direct contact via WhatsApp and email. All content lives in a single data
+                  file, so texts and stories can be updated without touching the layout.
+                </p>
+                <ul class="tags" aria-label="Tecnologias" data-label-en="Technologies">
+                  <li>React 19</li><li>Vite</li><li>CSS</li><li><span data-l="pt">Responsivo</span><span data-l="en">Responsive</span></li>
+                </ul>
+                <p class="links">
+                  <a class="btn-pill" href="https://jessicajornalista.com.br" target="_blank" rel="noopener">
+                    <span data-l="pt">Ver no ar</span><span data-l="en">Live site</span> <span class="arrow" aria-hidden="true">↗</span>
+                  </a>
+                  <a class="btn-pill" href="https://github.com/joselsouza/portfolio-jessica" target="_blank" rel="noopener">
+                    <span data-l="pt">Código</span><span data-l="en">Source</span> <span class="arrow" aria-hidden="true">↗</span>
+                  </a>
+                </p>
               </div>
-              <p class="project-kind">
-                <span data-l="pt">Portfólio para uma jornalista · freelance</span>
-                <span data-l="en">Portfolio for a journalist · freelance</span>
-              </p>
-              <p data-l="pt">
-                Criei a landing page da jornalista Jéssica Souza, com passagens por O Globo, Extra, Canal Futura
-                e BandNews FM. O site reúne apresentação, currículo, uma galeria das matérias publicadas
-                organizada por veículo e contato direto por WhatsApp e e-mail. Todo o conteúdo fica em um único
-                arquivo de dados, para que textos e matérias sejam atualizados sem mexer no layout.
-              </p>
-              <p data-l="en">
-                I built the landing page for journalist Jéssica Souza, who has worked at O Globo, Extra, Canal
-                Futura and BandNews FM. The site brings together her bio, résumé, a gallery of published stories
-                grouped by outlet, and direct contact via WhatsApp and email. All content lives in a single data
-                file, so texts and stories can be updated without touching the layout.
-              </p>
-              <ul class="tags" aria-label="Tecnologias">
-                <li>React 19</li><li>Vite</li><li>CSS</li><li><span data-l="pt">Responsivo</span><span data-l="en">Responsive</span></li>
-              </ul>
-              <p class="links">
-                <a class="btn-pill" href="https://jessicajornalista.com.br" target="_blank" rel="noopener">
-                  <span data-l="pt">Ver no ar</span><span data-l="en">Live site</span> <span class="arrow" aria-hidden="true">↗</span>
-                </a>
-                <a class="btn-pill" href="https://github.com/joselsouza/portfolio-jessica" target="_blank" rel="noopener">
-                  <span data-l="pt">Código</span><span data-l="en">Source</span> <span class="arrow" aria-hidden="true">↗</span>
-                </a>
-              </p>
+              <figure class="project-card window">
+                <div class="window-bar">
+                  <span class="window-icon" aria-hidden="true">
+                    <svg viewBox="0 0 16 16"><rect x="1.5" y="2.5" width="13" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" /><path d="M1.5 6h13" stroke="currentColor" stroke-width="1.5" /></svg>
+                  </span>
+                  <span class="window-title">jessicajornalista.com.br</span>
+                </div>
+                <div
+                  class="card-shot mini-site"
+                  role="img"
+                  aria-label="Miniatura ilustrativa da landing page: menu com Matérias, Currículo e Contato, foto, nome, apresentação e galeria de matérias."
+                  data-label-en="Illustrative thumbnail of the landing page: menu with Stories, Résumé and Contact, photo, name, bio and a gallery of stories."
+                >
+                  <div class="ms-nav">
+                    <span class="ms-brand">Jéssica Souza</span>
+                    <span class="ms-links">
+                      <span data-l="pt">Matérias</span><span data-l="en">Stories</span>
+                      <span data-l="pt">Currículo</span><span data-l="en">Résumé</span>
+                      <span data-l="pt">Contato</span><span data-l="en">Contact</span>
+                    </span>
+                  </div>
+                  <div class="ms-hero">
+                    <div class="ms-photo"></div>
+                    <div class="ms-copy">
+                      <span class="ms-name">Jéssica Souza</span>
+                      <span class="ms-role"><span data-l="pt">Jornalista</span><span data-l="en">Journalist</span></span>
+                      <span class="ms-line"></span>
+                      <span class="ms-line"></span>
+                      <span class="ms-line"></span>
+                      <span class="ms-line ms-line--short"></span>
+                      <span class="ms-cta"><span data-l="pt">Ver matérias</span><span data-l="en">See stories</span></span>
+                    </div>
+                  </div>
+                  <div class="ms-band">
+                    <span class="ms-story"><span class="ms-outlet">O Globo</span></span>
+                    <span class="ms-story"><span class="ms-outlet">Extra</span></span>
+                    <span class="ms-story"><span class="ms-outlet">BandNews FM</span></span>
+                  </div>
+                </div>
+              </figure>
             </li>
 
             <li class="project">
-              <div class="project-head">
-                <h3>Atlas: <span data-l="pt">Agente RAG</span><span data-l="en">RAG Agent</span></h3>
-                <span class="date">
-                  <span data-l="pt">ago. de 2026</span><span data-l="en">Aug 2026</span>
-                </span>
+              <div class="project-text">
+                <div class="project-head">
+                  <h3>Atlas: <span data-l="pt">Agente RAG</span><span data-l="en">RAG Agent</span></h3>
+                  <p class="project-meta">
+                    <span class="date"><span data-l="pt">ago. de 2026</span><span data-l="en">Aug 2026</span></span>
+                  </p>
+                </div>
+                <p class="project-kind">
+                  <span data-l="pt">Projeto final do curso “Agents For Everything”</span>
+                  <span data-l="en">Final project for the “Agents For Everything” course</span>
+                </p>
+                <p data-l="pt">
+                  Agente em Python que responde perguntas sobre o Oscar 2026 a partir de uma base de conhecimento
+                  local. O texto é dividido em trechos e transformado em embeddings com a API do Gemini; a
+                  pergunta do usuário passa pelo mesmo processo e o <strong>FAISS</strong> encontra os trechos
+                  mais próximos por similaridade. O Gemini então gera a resposta usando só esse contexto
+                  recuperado.
+                </p>
+                <p data-l="en">
+                  A Python agent that answers questions about the 2026 Oscars from a local knowledge base. The
+                  text is split into chunks and turned into embeddings with the Gemini API; the user's question
+                  goes through the same step and <strong>FAISS</strong> finds the closest chunks by similarity.
+                  Gemini then writes the answer using only that retrieved context.
+                </p>
+                <ul class="tags" aria-label="Tecnologias" data-label-en="Technologies">
+                  <li>Python</li><li>Gemini API</li><li>FAISS</li><li>NumPy</li><li>RAG</li>
+                </ul>
+                <p class="links">
+                  <a class="btn-pill" href="https://github.com/joselsouza/agenterag" target="_blank" rel="noopener">
+                    <span data-l="pt">Código</span><span data-l="en">Source</span> <span class="arrow" aria-hidden="true">↗</span>
+                  </a>
+                </p>
               </div>
-              <p class="project-kind">
-                <span data-l="pt">Projeto final do curso “Agents For Everything”</span>
-                <span data-l="en">Final project for the “Agents For Everything” course</span>
-              </p>
-              <p data-l="pt">
-                Agente em Python que responde perguntas sobre o Oscar 2026 a partir de uma base de conhecimento
-                local. O texto é dividido em trechos e transformado em embeddings com a API do Gemini; a
-                pergunta do usuário passa pelo mesmo processo e o <strong>FAISS</strong> encontra os trechos
-                mais próximos por similaridade. O Gemini então gera a resposta usando só esse contexto
-                recuperado.
-              </p>
-              <p data-l="en">
-                A Python agent that answers questions about the 2026 Oscars from a local knowledge base. The
-                text is split into chunks and turned into embeddings with the Gemini API; the user's question
-                goes through the same step and <strong>FAISS</strong> finds the closest chunks by similarity.
-                Gemini then writes the answer using only that retrieved context.
-              </p>
-              <ul class="tags" aria-label="Tecnologias">
-                <li>Python</li><li>Gemini API</li><li>FAISS</li><li>NumPy</li><li>RAG</li>
-              </ul>
-              <p class="links">
-                <a class="btn-pill" href="https://github.com/joselsouza/agenterag" target="_blank" rel="noopener">
-                  <span data-l="pt">Código</span><span data-l="en">Source</span> <span class="arrow" aria-hidden="true">↗</span>
-                </a>
-              </p>
+              <figure class="project-card window window--terminal">
+                <div class="window-bar">
+                  <span class="window-icon" aria-hidden="true">
+                    <svg viewBox="0 0 16 16"><rect x="1.5" y="2.5" width="13" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" /><path d="M4.5 6.5 6.5 8l-2 1.5M8 10h3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                  </span>
+                  <span class="window-title">python agenterag.py</span>
+                </div>
+<pre class="terminal" data-l="pt"><span class="t-dim">$</span> python agenterag.py
+<span class="t-agent">Sou Atlas, e sei tudo sobre o Oscar 2026. Como posso ajudar?</span>
+<span class="t-dim">Qual a sua pergunta?</span> <span class="t-user">Quem venceu o Oscar de Melhor Ator?</span>
+
+<span class="t-dim">Atlas está pensando...</span>
+
+<span class="t-agent">Atlas responde:</span>
+Michael B. Jordan venceu o Oscar de Melhor Ator pelo seu papel duplo em Pecadores (Sinners).<span class="t-cursor" aria-hidden="true"></span></pre>
+<pre class="terminal" data-l="en"><span class="t-dim">$</span> python agenterag.py
+<span class="t-agent">I'm Atlas, and I know all about the 2026 Oscars. How can I help?</span>
+<span class="t-dim">What's your question?</span> <span class="t-user">Who won the Oscar for Best Actor?</span>
+
+<span class="t-dim">Atlas is thinking...</span>
+
+<span class="t-agent">Atlas answers:</span>
+Michael B. Jordan won the Oscar for Best Actor for his dual role in Sinners.<span class="t-cursor" aria-hidden="true"></span></pre>
+                <figcaption class="terminal-note">
+                  <span data-l="pt">Exemplo de uso tirado do README do projeto.</span>
+                  <span data-l="en">Usage example from the project's README, translated from Portuguese.</span>
+                </figcaption>
+              </figure>
             </li>
           </ol>
         </section>
