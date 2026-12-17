@@ -1,6 +1,6 @@
 # José Neto
 
-> Desenvolvedor Full Stack no RJ (Brasil). Aplicações Web + IA: constrói aplicações web completas, do back-end à interface, e integra IA para resolver problemas reais. Trabalha com TypeScript de ponta a ponta (Node.js no back-end, React no front-end) e Python para projetos com IA.
+> Desenvolvedor Full Stack no RJ (Brasil). Aplicações Web + IA: construindo aplicações web para resolver problemas reais. Trabalha com TypeScript de ponta a ponta (Node.js no back-end, React no front-end) e Python para projetos com IA.
 
 Site pessoal em português e inglês: https://joseluisneto.com.br/
 
