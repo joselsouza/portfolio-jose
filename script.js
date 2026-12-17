@@ -23,6 +23,13 @@
     if (nav) nav.setAttribute('aria-label', lang === 'en' ? 'Sections' : 'Seções');
     var prefs = document.getElementById('prefs');
     if (prefs) prefs.setAttribute('aria-label', lang === 'en' ? 'Preferences' : 'Preferências');
+    document.querySelectorAll('img[data-alt-pt]').forEach(function (img) {
+      img.alt = lang === 'en' ? img.dataset.altEn : img.dataset.altPt;
+    });
+    document.querySelectorAll('[data-label-en]').forEach(function (el) {
+      if (!el.dataset.labelPt) el.dataset.labelPt = el.getAttribute('aria-label') || '';
+      el.setAttribute('aria-label', lang === 'en' ? el.dataset.labelEn : el.dataset.labelPt);
+    });
   }
 
   langButtons.forEach(function (b) {
@@ -115,16 +122,24 @@
     }).observe(sentinel);
   }
 
-  document.querySelectorAll('.demo-toggle').forEach(function (link) {
-    var fig = document.getElementById(link.getAttribute('aria-controls'));
+  // Demonstração em vídeo: o botão e o card do projeto controlam a mesma figura.
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var demoToggles = Array.prototype.slice.call(document.querySelectorAll('.demo-toggle'));
+
+  demoToggles.forEach(function (link) {
+    var id = link.getAttribute('aria-controls');
+    var fig = document.getElementById(id);
     if (!fig) return;
     var video = fig.querySelector('video');
     link.addEventListener('click', function (e) {
       e.preventDefault();
       var abrir = fig.hidden;
       fig.hidden = !abrir;
-      link.setAttribute('aria-expanded', String(abrir));
+      demoToggles.forEach(function (t) {
+        if (t.getAttribute('aria-controls') === id) t.setAttribute('aria-expanded', String(abrir));
+      });
       if (abrir) {
+        fig.scrollIntoView({ block: 'nearest', behavior: reduceMotion.matches ? 'auto' : 'smooth' });
         var p = video.play();
         if (p && p.catch) p.catch(function () {});
       } else {
