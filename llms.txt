@@ -9,7 +9,7 @@ Site pessoal em português e inglês: https://joseluisneto.com.br/
 - Formação: Análise e Desenvolvimento de Sistemas na Universidade Veiga de Almeida (2025 a 2027, em curso).
 - Idiomas: português (nativo) e inglês (avançado).
 - Experiência: CMX Tecnologia, como Analista de TI Jr. (mai. de 2025 a set. de 2026) e Estagiário de TI (fev. a abr. de 2025), com automações em n8n, agentes de IA, integrações com APIs e banco de dados vetorial para agentes RAG.
-- Stack: Node.js, TypeScript, Express, Prisma, Zod, React, Vite, PWA, HTML, CSS, PostgreSQL, Supabase, IndexedDB, Vitest, Docker, GitHub Actions, Cloudflare, Python, Gemini API, FAISS, RAG, n8n.
+- Stack: Node.js, TypeScript, Express, Prisma, Zod, React, Vite, PWA, PostgreSQL, Supabase, IndexedDB, Vitest, Docker, GitHub Actions, Cloudflare, Python, RAG, n8n.
 
 ## Projetos
 

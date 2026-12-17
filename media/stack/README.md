@@ -4,4 +4,4 @@
 Cada SVG recebeu apenas o atributo `fill` com a cor oficial registrada no Simple Icons.
 As marcas pertencem aos respectivos donos e aparecem só para identificar as tecnologias usadas.
 
-IndexedDB, FAISS e RAG não têm ícone no Simple Icons: os adesivos delas mostram só o nome.
+IndexedDB e RAG não têm ícone no Simple Icons: os adesivos deles mostram só o nome.
