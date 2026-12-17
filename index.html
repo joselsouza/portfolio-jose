@@ -7,13 +7,13 @@
     <meta name="description" content="José Neto, desenvolvedor de software. Projetos com TypeScript, Node.js, React e Python." />
     <meta property="og:title" content="José Neto" />
     <meta property="og:description" content="Desenvolvedor de software. Projetos com TypeScript, Node.js, React e Python." />
-    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0f0f0f" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f3f1ec" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400..700&display=swap"
       rel="stylesheet"
     />
     <script>
@@ -90,8 +90,8 @@
               continuous deployment, payments and apps that work well on mobile.
             </p>
             <p class="cv">
-              <a data-l="pt" href="cv/CV_JOSELUIS.pdf" target="_blank" rel="noopener">Ver currículo (PDF) ↗</a>
-              <a data-l="en" href="cv/CV_JOSELUIS_EN.pdf" target="_blank" rel="noopener">View résumé (PDF) ↗</a>
+              <a class="btn-pill" data-l="pt" href="cv/CV_JOSELUIS.pdf" target="_blank" rel="noopener">Ver currículo (PDF) <span class="arrow" aria-hidden="true">↗</span></a>
+              <a class="btn-pill" data-l="en" href="cv/CV_JOSELUIS_EN.pdf" target="_blank" rel="noopener">View résumé (PDF) <span class="arrow" aria-hidden="true">↗</span></a>
             </p>
           </div>
         </section>
@@ -163,14 +163,20 @@
                 <li>React 19</li><li>Vite</li><li>face-api.js</li><li>Docker</li>
               </ul>
               <p class="links">
-                <a href="media/angrafight-demo.mp4" class="demo-toggle" aria-controls="demo-angrafight" aria-expanded="false">
-                  <span data-l="pt">Ver demonstração</span><span data-l="en">Watch demo</span> ▸
+                <a class="btn-pill demo-toggle" href="media/angrafight-demo.mp4" aria-controls="demo-angrafight" aria-expanded="false">
+                  <span data-l="pt">Ver demonstração</span><span data-l="en">Watch demo</span> <span class="arrow arrow--play" aria-hidden="true">▸</span>
                 </a>
-                <a href="https://angrafight.pages.dev" target="_blank" rel="noopener">
-                  <span data-l="pt">Ver no ar</span><span data-l="en">Live app</span> ↗
+                <a class="btn-pill" href="https://angrafight.pages.dev" target="_blank" rel="noopener">
+                  <span data-l="pt">Ver no ar</span><span data-l="en">Live app</span> <span class="arrow" aria-hidden="true">↗</span>
                 </a>
               </p>
-              <figure class="demo" id="demo-angrafight" hidden>
+              <figure class="demo window" id="demo-angrafight" hidden>
+                <div class="window-bar" aria-hidden="true">
+                  <span class="window-icon">
+                    <svg viewBox="0 0 16 16"><rect x="1.5" y="3" width="13" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" /><path d="M6.5 6v4l3.5-2z" fill="currentColor" /></svg>
+                  </span>
+                  <span class="window-title">angrafight-demo.mp4</span>
+                </div>
                 <video controls muted playsinline preload="none" poster="media/angrafight-demo.jpg" width="1280" height="800">
                   <source src="https://cdn.jsdelivr.net/gh/joselsouza/portfolio-jose@cc0497e02037ac54528147a37e99441f69f81dc7/media/angrafight-demo.mp4" type="video/mp4" />
                   <source src="media/angrafight-demo.mp4" type="video/mp4" />
@@ -212,11 +218,11 @@
                 <li>Durable Objects</li><li>Capacitor</li><li>Vitest</li>
               </ul>
               <p class="links">
-                <a href="https://timer.angrafight.com.br" target="_blank" rel="noopener">
-                  <span data-l="pt">Ver no ar</span><span data-l="en">Live app</span> ↗
+                <a class="btn-pill" href="https://timer.angrafight.com.br" target="_blank" rel="noopener">
+                  <span data-l="pt">Ver no ar</span><span data-l="en">Live app</span> <span class="arrow" aria-hidden="true">↗</span>
                 </a>
-                <a href="https://timer.angrafight.com.br/#/app" target="_blank" rel="noopener">
-                  <span data-l="pt">App Android TV</span><span data-l="en">Android TV app</span> ↗
+                <a class="btn-pill" href="https://timer.angrafight.com.br/#/app" target="_blank" rel="noopener">
+                  <span data-l="pt">App Android TV</span><span data-l="en">Android TV app</span> <span class="arrow" aria-hidden="true">↗</span>
                 </a>
               </p>
             </li>
@@ -253,11 +259,11 @@
                 <li>pdf.js</li><li>Dexie</li><li>Supabase</li><li>Cloudflare Workers</li>
               </ul>
               <p class="links">
-                <a href="https://meucaderno.joseluisneto.com.br" target="_blank" rel="noopener">
-                  <span data-l="pt">Ver no ar</span><span data-l="en">Live app</span> ↗
+                <a class="btn-pill" href="https://meucaderno.joseluisneto.com.br" target="_blank" rel="noopener">
+                  <span data-l="pt">Ver no ar</span><span data-l="en">Live app</span> <span class="arrow" aria-hidden="true">↗</span>
                 </a>
-                <a href="https://github.com/joselsouza/caderno-virtual" target="_blank" rel="noopener">
-                  <span data-l="pt">Código</span><span data-l="en">Source</span> ↗
+                <a class="btn-pill" href="https://github.com/joselsouza/caderno-virtual" target="_blank" rel="noopener">
+                  <span data-l="pt">Código</span><span data-l="en">Source</span> <span class="arrow" aria-hidden="true">↗</span>
                 </a>
               </p>
             </li>
@@ -292,11 +298,11 @@
                 <li>React 19</li><li>Vite</li><li>CSS</li><li><span data-l="pt">Responsivo</span><span data-l="en">Responsive</span></li>
               </ul>
               <p class="links">
-                <a href="https://jessicajornalista.com.br" target="_blank" rel="noopener">
-                  <span data-l="pt">Ver no ar</span><span data-l="en">Live site</span> ↗
+                <a class="btn-pill" href="https://jessicajornalista.com.br" target="_blank" rel="noopener">
+                  <span data-l="pt">Ver no ar</span><span data-l="en">Live site</span> <span class="arrow" aria-hidden="true">↗</span>
                 </a>
-                <a href="https://github.com/joselsouza/portfolio-jessica" target="_blank" rel="noopener">
-                  <span data-l="pt">Código</span><span data-l="en">Source</span> ↗
+                <a class="btn-pill" href="https://github.com/joselsouza/portfolio-jessica" target="_blank" rel="noopener">
+                  <span data-l="pt">Código</span><span data-l="en">Source</span> <span class="arrow" aria-hidden="true">↗</span>
                 </a>
               </p>
             </li>
@@ -329,8 +335,8 @@
                 <li>Python</li><li>Gemini API</li><li>FAISS</li><li>NumPy</li><li>RAG</li>
               </ul>
               <p class="links">
-                <a href="https://github.com/joselsouza/agenterag" target="_blank" rel="noopener">
-                  <span data-l="pt">Código</span><span data-l="en">Source</span> ↗
+                <a class="btn-pill" href="https://github.com/joselsouza/agenterag" target="_blank" rel="noopener">
+                  <span data-l="pt">Código</span><span data-l="en">Source</span> <span class="arrow" aria-hidden="true">↗</span>
                 </a>
               </p>
             </li>
