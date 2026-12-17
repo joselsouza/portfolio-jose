@@ -13,7 +13,7 @@
   function applyLang(lang) {
     root.dataset.lang = lang;
     root.lang = lang === 'en' ? 'en' : 'pt-BR';
-    document.title = 'José Neto';
+    document.title = lang === 'en' ? 'José Neto · Full Stack Developer' : 'José Neto · Desenvolvedor Full Stack';
     langButtons.forEach(function (b) {
       b.setAttribute('aria-current', String(b.dataset.setLang === lang));
     });
@@ -190,4 +190,30 @@
       fallback();
     }
   });
+})();
+
+// ===== Fase 8: entrada suave das seções =====
+// Só esconde o conteúdo depois que o JS confirma que vai poder mostrá-lo de volta.
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var items = document.querySelectorAll('main > .block:not(.hero) > :not(.projects), .projects > li');
+  if (!items.length) return;
+
+  var io = new IntersectionObserver(
+    function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-in');
+        io.unobserve(entry.target);
+      });
+    },
+    { rootMargin: '0px 0px -6% 0px' }
+  );
+
+  items.forEach(function (el) {
+    el.classList.add('reveal');
+    io.observe(el);
+  });
+  document.documentElement.classList.add('reveal-on');
 })();
