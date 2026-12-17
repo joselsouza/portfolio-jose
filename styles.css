@@ -537,26 +537,6 @@ a.card-shot:focus-visible {
   border-radius: 0 0 var(--radius) var(--radius);
 }
 
-.card-play {
-  position: absolute;
-  left: 16px;
-  bottom: 16px;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 8px 16px 8px 14px;
-  border-radius: 999px;
-  background: #151514;
-  color: #f3f1ec;
-  font: 500 var(--fs-small) / 1.2 var(--font-sans);
-  box-shadow: 0 8px 24px -8px rgba(0, 0, 0, 0.45);
-  transition: transform 0.2s ease;
-}
-
-a.card-shot:hover .card-play {
-  transform: translateY(-2px);
-}
-
 /* Miniatura em HTML/CSS da landing da Jéssica (cores fixas: é um "print" de um site claro) */
 
 }
@@ -863,13 +843,8 @@ h4 {
   a,
   .btn-pill,
   .btn-pill .arrow,
-  .nav-link,
-  .card-play {
+  .nav-link {
     transition: none;
-  }
-
-  a.card-shot:hover .card-play {
-    transform: none;
   }
 
   .btn-pill:hover .arrow {
