@@ -1,0 +1,11 @@
+# Arquivos do repositório que não devem ser publicados como assets do site.
+.git
+.github
+.gitignore
+.wrangler
+.claude
+.DS_Store
+node_modules
+wrangler.jsonc
+.assetsignore
+media/stack/README.md
