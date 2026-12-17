@@ -1411,23 +1411,59 @@ h4 {
   color: var(--fg);
 }
 
-/* ===== Ícone: kimono com faixa roxa ===== */
+/* ===== Mascote: personagem de kimono branco com faixa roxa ===== */
 
-.brand-icon {
-  flex: none;
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: clamp(24px, 4vw, 48px);
+}
+
+.hero > * {
+  grid-column: 1;
+}
+
+.hero > .hero-about {
+  grid-column: 1 / -1;
+}
+
+.hero > .hero-mascot {
+  grid-column: 2;
+  grid-row: 1 / span 3;
   align-self: center;
-  width: 22px;
-  height: 22px;
-  margin-right: -2px;
+  width: clamp(180px, 22vw, 250px);
+  height: auto;
+  margin-right: clamp(0px, 2vw, 24px);
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .brand-icon {
-    transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+  .hero-mascot {
+    animation: mascot-float 6s ease-in-out infinite;
+  }
+}
+
+@keyframes mascot-float {
+  0%,
+  100% {
+    transform: translateY(0);
   }
 
-  .brand:hover .brand-icon {
-    transform: rotate(-8deg) translateY(-1px);
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero > .hero-mascot {
+    grid-column: 1;
+    grid-row: auto;
+    justify-self: start;
+    width: 104px;
+    margin: 0 0 16px -6px;
   }
 }
 
