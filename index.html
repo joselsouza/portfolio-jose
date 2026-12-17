@@ -37,33 +37,47 @@
 
     <div class="page">
       <header class="top">
-        <a class="brand" href="./">
-          <span class="brand-name">José Neto</span>
-          <span class="brand-sep" aria-hidden="true">|</span>
-          <span class="brand-handle">@joseluisneto</span>
-        </a>
-
-        <nav class="top-nav" aria-label="Preferências">
-          <a class="nav-link" href="#projetos">
-            <span data-l="pt">Projetos</span><span data-l="en">Projects</span>
+        <div class="top-inner">
+          <a class="brand" href="./">
+            <span class="brand-name">José Neto</span>
+            <span class="brand-sep" aria-hidden="true">|</span>
+            <span class="brand-handle">@joseluisneto</span>
           </a>
-          <a class="nav-link" data-l="pt" href="cv/CV_JOSELUIS.pdf" target="_blank" rel="noopener">Currículo</a>
-          <a class="nav-link" data-l="en" href="cv/CV_JOSELUIS_EN.pdf" target="_blank" rel="noopener">Résumé</a>
-          <div class="langs">
-            <button type="button" class="lang" data-set-lang="pt" aria-label="Português">pt</button>
-            <span aria-hidden="true">/</span>
-            <button type="button" class="lang" data-set-lang="en" aria-label="English">en</button>
+
+          <nav class="nav-pill" id="site-nav" aria-label="Seções">
+            <a class="nav-link" href="#projetos" data-section="projetos">
+              <span data-l="pt">Projetos</span><span data-l="en">Projects</span>
+            </a>
+            <a class="nav-link" href="#experiencia" data-section="experiencia">
+              <span data-l="pt">Experiência</span><span data-l="en">Experience</span>
+            </a>
+            <a class="nav-link" href="#stack" data-section="stack">Stack</a>
+            <a class="nav-link" href="#contato" data-section="contato">
+              <span data-l="pt">Contato</span><span data-l="en">Contact</span>
+            </a>
+          </nav>
+
+          <div class="prefs-pill" id="prefs" role="group" aria-label="Preferências">
+            <a class="prefs-cv" data-l="pt" href="cv/CV_JOSELUIS.pdf" target="_blank" rel="noopener">CV</a>
+            <a class="prefs-cv" data-l="en" href="cv/CV_JOSELUIS_EN.pdf" target="_blank" rel="noopener">CV</a>
+            <span class="prefs-sep" aria-hidden="true"></span>
+            <div class="langs">
+              <button type="button" class="lang" data-set-lang="pt" aria-label="Português">pt</button>
+              <span aria-hidden="true">/</span>
+              <button type="button" class="lang" data-set-lang="en" aria-label="English">en</button>
+            </div>
+            <span class="prefs-sep" aria-hidden="true"></span>
+            <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Alternar tema">
+              <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true">
+                <circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.5" />
+                <path d="M8 1.75a6.25 6.25 0 0 1 0 12.5z" fill="currentColor" />
+              </svg>
+            </button>
           </div>
-          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Alternar tema">
-            <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true">
-              <circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.5" />
-              <path d="M8 1.75a6.25 6.25 0 0 1 0 12.5z" fill="currentColor" />
-            </svg>
-          </button>
-        </nav>
+        </div>
       </header>
 
-      <main id="content">
+      <main id="content" tabindex="-1">
         <section class="block">
           <h1>
             <span data-l="pt">Sobre mim</span><span data-l="en">About me</span>
@@ -420,7 +434,7 @@
 
       </main>
 
-      <footer class="foot">
+      <footer class="foot" id="contato">
         <a href="https://github.com/joselsouza" target="_blank" rel="noopener">GitHub</a>
         <a href="https://www.linkedin.com/in/joseluisneto/" target="_blank" rel="noopener">LinkedIn</a>
       </footer>
