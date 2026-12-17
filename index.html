@@ -528,69 +528,6 @@
               </figure>
             </li>
 
-            <li class="project">
-              <div class="project-text">
-                <div class="project-head">
-                  <h3>Atlas: <span data-l="pt">Agente RAG</span><span data-l="en">RAG Agent</span></h3>
-                  <p class="project-meta">
-                    <span class="date"><span data-l="pt">ago. de 2026</span><span data-l="en">Aug 2026</span></span>
-                  </p>
-                </div>
-                <p class="project-kind">
-                  <span data-l="pt">Projeto final do curso “Agents For Everything”</span>
-                  <span data-l="en">Final project for the “Agents For Everything” course</span>
-                </p>
-                <p data-l="pt">
-                  Agente em Python que responde perguntas sobre o Oscar 2026 a partir de uma base de conhecimento
-                  local. O texto é dividido em trechos e transformado em embeddings com a API do Gemini; a
-                  pergunta do usuário passa pelo mesmo processo e o <strong>FAISS</strong> encontra os trechos
-                  mais próximos por similaridade. O Gemini então gera a resposta usando só esse contexto
-                  recuperado.
-                </p>
-                <p data-l="en">
-                  A Python agent that answers questions about the 2026 Oscars from a local knowledge base. The
-                  text is split into chunks and turned into embeddings with the Gemini API; the user's question
-                  goes through the same step and <strong>FAISS</strong> finds the closest chunks by similarity.
-                  Gemini then writes the answer using only that retrieved context.
-                </p>
-                <ul class="tags" aria-label="Tecnologias" data-label-en="Technologies">
-                  <li>Python</li><li>Gemini API</li><li>FAISS</li><li>NumPy</li><li>RAG</li>
-                </ul>
-                <p class="links">
-                  <a class="btn-pill" href="https://github.com/joselsouza/agenterag" target="_blank" rel="noopener">
-                    <span data-l="pt">Código</span><span data-l="en">Source</span> <span class="arrow" aria-hidden="true">↗</span>
-                  </a>
-                </p>
-              </div>
-              <figure class="project-card window window--terminal">
-                <div class="window-bar">
-                  <span class="window-icon" aria-hidden="true">
-                    <svg viewBox="0 0 16 16"><rect x="1.5" y="2.5" width="13" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" /><path d="M4.5 6.5 6.5 8l-2 1.5M8 10h3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
-                  </span>
-                  <span class="window-title">python agenterag.py</span>
-                </div>
-<pre class="terminal" data-l="pt"><span class="t-dim">$</span> python agenterag.py
-<span class="t-agent">Sou Atlas, e sei tudo sobre o Oscar 2026. Como posso ajudar?</span>
-<span class="t-dim">Qual a sua pergunta?</span> <span class="t-user">Quem venceu o Oscar de Melhor Ator?</span>
-
-<span class="t-dim">Atlas está pensando...</span>
-
-<span class="t-agent">Atlas responde:</span>
-Michael B. Jordan venceu o Oscar de Melhor Ator pelo seu papel duplo em Pecadores (Sinners).<span class="t-cursor" aria-hidden="true"></span></pre>
-<pre class="terminal" data-l="en"><span class="t-dim">$</span> python agenterag.py
-<span class="t-agent">I'm Atlas, and I know all about the 2026 Oscars. How can I help?</span>
-<span class="t-dim">What's your question?</span> <span class="t-user">Who won the Oscar for Best Actor?</span>
-
-<span class="t-dim">Atlas is thinking...</span>
-
-<span class="t-agent">Atlas answers:</span>
-Michael B. Jordan won the Oscar for Best Actor for his dual role in Sinners.<span class="t-cursor" aria-hidden="true"></span></pre>
-                <figcaption class="terminal-note">
-                  <span data-l="pt">Exemplo de uso tirado do README do projeto.</span>
-                  <span data-l="en">Usage example from the project's README, translated from Portuguese.</span>
-                </figcaption>
-              </figure>
-            </li>
           </ol>
         </section>
 
