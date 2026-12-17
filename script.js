@@ -47,7 +47,7 @@
   }
 
   function syncThemeMeta() {
-    var color = currentTheme() === 'dark' ? '#141412' : '#f3f1ec';
+    var color = currentTheme() === 'dark' ? '#141412' : '#ffffff';
     themeMeta.forEach(function (m) {
       m.setAttribute('content', color);
     });

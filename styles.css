@@ -1,18 +1,18 @@
 :root {
-  --bg: #f3f1ec;
+  --bg: #ffffff;
   --fg: #151514;
   --muted: #5c5b55;
   --subtle: #64625b;
   --accent: #a9821c;
   --accent-text: #7b5e0d;
-  --card: #ebe8e1;
-  --line: #d8d4ca;
-  --tag-bg: #ebe8e1;
+  --card: #f6f5f1;
+  --line: #e2dfd7;
+  --tag-bg: #f4f2ed;
   --link-line: #b3ad9f;
   --focus: #7b5e0d;
   --ok: #2f8f4e;
   --ok-ring: rgba(47, 143, 78, 0.22);
-  --shadow: 0 1px 2px rgba(21, 21, 20, 0.04), 0 18px 40px -20px rgba(21, 21, 20, 0.22);
+  --shadow: 0 1px 2px rgba(21, 21, 20, 0.05), 0 18px 40px -20px rgba(21, 21, 20, 0.2);
 
   --font-sans: 'Schibsted Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -1215,7 +1215,7 @@ h4 {
 /* ===== Fase 6: stack (adesivos) ===== */
 
 :root {
-  --sticker-paper: #fdfcf9;
+  --sticker-paper: #fbfaf7;
   --sticker-back: #d9d4c7;
   --sticker-ink: #151514;
   --sticker-edge: rgba(21, 21, 20, 0.1);
